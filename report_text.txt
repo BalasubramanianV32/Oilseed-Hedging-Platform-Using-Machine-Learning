@@ -1,0 +1,1103 @@
+
+--- Page 1 ---
+M A C H I N E  L E A R N I N G - B A S E D  O I L S E E D  P R I C E  P R E D I C T I O N
+F O R
+E F F E C T I V E  H E D G I N G  S T R A T E G I E S
+A N N A  U N I V E R S I T Y : :  C H E N N A I  6 0 0  0 2 5
+M a y  2 0 2 6  - 2 0 2 7
+S t .  J O S E P H ' S  C O L L E G E  O F  E N G I N E E R I N G
+ 
+A  M I N I  P R O J E C T
+R E P O R T  S u b m i t t e d  b y
+B A L A S U B R A M A N I A N  V 3 1 2 3 2 1 2 0 5 0 3 2
+S H A C H I N  P R 3 1 2 3 2 1 2 0 5 2 0 8
+i n  p a r t i a l  f u l f i l l m e n t  f o r  t h e  a w a r d  o f  t h e  d e g r e e
+o f
+B A C H E L O R  O F  T E C H N O L O G Y
+I N
+I N F O R M A T I O N  T E C H N O L O G Y
+( A n A u t o n o m o u s  I n s t i t u t i o n )
+S t .  J o s e p h ' s  G r o u p  o f
+I n s t i t u t i o n
+O M R ,  C h e n n a i  6 0 0
+1 1 9
+
+--- Page 2 ---
+i i
+S I G N A T U R E
+S U P E R V I S O R
+M R .  M A D H A N  K R I S H N A N
+P r o f e s s o r ,
+D e p a r t m e n t  o f  I n f o r m a t i o n
+T e c h n o l o g y ,  S t .  J o s e p h ' s  C o l l e g e  o f
+E n g i n e e r i n g ,  O M R ,  C h e n n a i -
+6 0 0 1 1 9 .
+A N N A  U N I V E R S I T Y : :  C H E N N A I
+6 0 0  0 2 5
+S I G N A T U R E
+H E A D  O F  T H E  D E P A R T M E N T
+D R .  C  H E L T I N  G E N I T H A ,
+M . E . , P H . D . ,  P R O F E S S O R ,
+D e p a r t m e n t  o f  I n f o r m a t i o n
+T e c h n o l o g y ,  S t .  J o s e p h ' s  C o l l e g e  o f
+E n g i n e e r i n g ,  O M R ,  C h e n n a i -
+6 0 0 1 1 9 .
+B O N A F I D E  C E R T I F I C A T E
+C e r t i f i e d  t h a t  t h i s  M i n i  p r o j e c t  r e p o r t  " M A C H I N E  L E A R N I N G - B A S E D
+O I L S E E D  P R I C E  P R E D I C T I O N  F O R  E F F E C T I V E  H E D G I N G
+S T R A T E G I E S "  i s  t h e  b o n a f i d e  w o r k  o f  B A L A S U B R A M A N I A N  V
+( 3 1 2 3 2 1 2 0 5 0 3 2 )  a n d  S H A C H I N  P R  ( 3 1 2 3 2 1 2 0 5 2 0 8 )  w h o  c a r r i e d  o u t  t h e  p r o j e c t
+u n d e r  m y  s u p e r v i s i o n ,  f o r  t h e  p a r t i a l  f u l f i l l m e n t  o f  t h e  r e q u i r e m e n t s  f o r  t h e  a w a r d  o f
+t h e  d e g r e e  o f  B a c h e l o r  o f  T e c h n o l o g y  i n  I n f o r m a t i o n  T e c h n o l o g y .
+
+--- Page 3 ---
+i i i
+1 .
+2 .
+S L .
+N  O
+C o l l e g e
+n a m e
+B r a n c h
+S e m e s t e r
+I N T E R N A L  E X A M I N E R
+C E R T I F I C A T E  O F  E V A L U A T I O N
+:  S t .  J o s e p h ' s  C o l l e g e  o f
+E n g i n e e r i n g  :  I n f o r m a t i o n
+T e c h n o l o g y
+:  V I
+E X T E R N A L  E X A M I N E R
+T h e  r e p o r t  o f  t h e  M i n i  P r o j e c t  w o r k  s u b m i t t e d  b y  t h e  a b o v e  s t u d e n t s  i n  p a r t i a l
+f u l f i l l m e n t  f o r  t h e  a w a r d  o f  B a c h e l o r  o f  T e c h n o l o g y  D e g r e e  i n  I n f o r m a t i o n
+T e c h n o l o g y  o f  A n n a  U n i v e r s i t y  w e r e  e v a l u a t e d  a n d  c o n f i r m e d  t o  b e  r e p o r t s  o f
+t h e  w o r k  d o n e  b y  t h e  a b o v e  s t u d e n t s .
+S u b m i t t e d  f o r  M i n i  p r o j e c t  a n d  V i v a  E x a m i n a t i o n  h e l d  o n  
+T I T L E  O F  T H E  P R O J E C T
+M A C H I N E  L E A R N I N G - B A S E D
+O I L S E E D  P R I C E  P R E D I C T I O N  F O R
+E F F E C T I V E  H E D G I N G
+S T R A T E G I E S
+N A M E  O F
+T H E
+S T U D E N T S
+N A M E  O F  T H E
+S U P E R V I S O R
+BALASUBRAMANIAN V
+( 3 1 2 3 2 1 2 0 5 0 3 2 )
+S H A C H I N  P R
+( 3 1 2 3 2 1 2 0 5 2 0 8 )
+MR. MADHAN KRISHNAN  
+--- Page 4 ---
+i v
+A C K N O W L E D G E M E N T
+A t  t h e  o u t s e t  w e  w o u l d  l i k e  t o  e x p r e s s  o u r  s i n c e r e  g r a t i t u d e  t o  t h e  b e l o v e d  C h a i r m a n ,  D r .
+B a b u  M a n o h a r a n ,  M . A . ,  M . B . A . ,  P h . D . ,  f o r  h i s  c o n s t a n t  g u i d a n c e  a n d  s u p p o r t .
+W e  w o u l d  l i k e  t o  e x p r e s s  o u r  h e a r t f e l t  t h a n k s  t o  o u r  r e s p e c t e d  M a n a g i n g  D i r e c t o r ,  M r .  B .
+S h a s h i  S e k a r ,  M . S c  f o r  h i s  k i n d  e n c o u r a g e m e n t  a n d  b l e s s i n g s .
+W e  w i s h  t o  e x p r e s s  o u r  s i n c e r e  t h a n k s  t o  o u r  E x e c u t i v e  D i r e c t o r ,  M r s .  S .  J e s s i e  P r i y a ,
+M . C o m . ,  f o r  p r o v i d i n g  a m p l e  f a c i l i t i e s  i n  t h e  i n s t i t u t i o n .
+W e  e x p r e s s  o u r  d e e p e s t  g r a t i t u d e  a n d  t h a n k s  t o  o u r  b e l o v e d  P r i n c i p a l ,  D r .  V a d d i
+S e s h a g i r i  R a o ,  B . E . , M . E . ,  M . B . A . ,  P h . D . ,  F . I . E . ,  f o r  h i s  i n s p i r a t i o n a l  i d e a s  d u r i n g  t h e
+c o u r s e  o f  t h e  p r o j e c t .
+W e  a r e  i m m e n s e l y  g r a t e f u l  t o  o u r  e s t e e m e d  D e a n  S c h o o l  o f  C o m p u t i n g ,  M r s .  G .
+L a t h a s e l v i ,  B . E . ,  M . E . ,  ( P h . D ) . ,  f o r  h e r  i n v a l u a b l e  s u p p o r t  a n d  a c a d e m i c  g u i d a n c e
+t h r o u g h o u t  t h i s  e n d e a v o r .
+W e  w i s h  t o  e x p r e s s  o u r  s i n c e r e  t h a n k s  a n d  g r a t i t u d e  t o  D r .  H e l t i n  G e n i t h a ,  M . E . ,  P h . D ,
+H e a d  o f  t h e  D e p a r t m e n t  a n d  S u p e r v i s o r ,  D e p a r t m e n t  o f  I n f o r m a t i o n  T e c h n o l o g y ,  S t .
+J o s e p h ' s  C o l l e g e  o f  E n g i n e e r i n g  f o r  h e r  g u i d a n c e  a n d  a s s i s t a n c e  i n  s o l v i n g  t h e  v a r i o u s
+i n t r i c a c i e s  i n v o l v e d  i n  t h e  p r o j e c t .
+F i n a l l y ,  w e  t h a n k  o u r  d e p a r t m e n t  s t a f f  m e m b e r s  w h o  h e l p e d  u s  i n  t h e  s u c c e s s f u l
+c o m p l e t i o n  o f  t h i s  M i n i  p r o j e c t .
+--- Page 5 ---
+v
+1
+1 . 1
+1 . 2
+2
+3
+3 . 1
+3 . 1 . 1
+3 . 2
+3 . 2 . 1
+4
+4 . 1
+4 . 2
+4 . 3
+4 . 4
+4 . 5
+4 . 6
+5
+5 . 1
+5 . 2
+5 . 3
+5 . 3 . 1
+5 . 3 . 2
+5 . 3 . 3
+5 . 3 . 4
+5 . 3 . 5
+5 . 3 . 6
+5 . 3 . 7
+6
+C H A P T E R
+T A B L E  O F  C O N T E N T S
+T I T L E
+A B S T R A C T
+L I S T  O F  F I G U R E S
+L I S T  O F  A B B R E V I A T I O N S
+I N T R O D U C T I O N
+I N T R O D U C T I O N
+O B J E C T I V E S
+L I T E R A T U R E  S U R V E Y
+S Y S T E M  A N A L Y S I S
+E X I S T I N G  S Y S T E M  F O R  O I L S E E D  P R I C E  P R E D I C T I O N
+L I M I T A T I O N S  O F  E X I S T I N G  S Y S T E M
+P R O P O S E D  S Y S T E M
+A D V A N T A G E S  O F  P R O P O S E D  S Y S T E M
+S Y S T E M  D E S I G N
+M E T H O D O L O G Y  O F  P R O P O S E D  S Y S T E M
+S Y S T E M  F L O W
+U S E  C A S E  D I A G R A M
+S E Q U E N C E  D I A G R A M
+A C T I V I T Y  D I A G R A M
+C L A S S  D I A G R A M
+S Y S T E M  I M P L E M E N T A T I O N
+M O D E L  D E S C R I P T I O N
+A R C H I T E C T U R E  O V E R V I E W
+M E T H O D O L O G Y
+D A T A  C O L L E C T I O N
+D A T A  P R E P R O C E S S I N G
+D A T A  A U G M E N T A T I O N
+M O D E L  D E V E L O P M E N T
+M O D E L  T R A I N I N G
+M O D E L  E V A L U A T I O N
+I M P A C T  A N A L Y S I S
+C O N C L U S I O N  A N D  F U T U R E  S C O P E
+A P P E N D I C E S
+R E F E R E N C E S
+P A G E  N O
+v i i
+i
+v i
+v i i
+1
+1
+2
+3
+7
+7
+7
+8
+9
+1 0
+1 0
+1 2
+1 3
+1 4
+1 6
+1 8
+2 1
+2 1
+2 2
+2 4
+2 4
+2 5
+2 7
+2 7
+2 9
+2 9
+3 1
+3 2
+3 5
+5 3
+--- Page 6 ---
+v
+i
+F I G U R E  N O
+L I S T  O F  F I G U R E S
+P A G ET I T L E
+M e t h o d o l o g y  D i a g r a m
+S y s t e m  F l o w  D i a g r a m  
+U s e  c a s e  D i a g r a m  
+S e q u e n c e  D i a g r a m  f o r  o i l s e e d  p r e d i c t i o n  
+S e q u e n c e  D i a g r a m  f o r  H e d g i n g  S t r a t e g y  A n a l y s i s  
+A c t i v i t y  D i a g r a m  
+C l a s s  D i a g r a m  f o r  O i l s e e d  P r e d i c t i o n  
+H e d g i n g  S t r a t e g y  A n a l y s i s  
+M o d e l  A r c h i t e c t u r e  f o r  O i l s e e d  p r e d i c t i o n  u s i n g  l i n e a r  r e g r e s s i o n  
+L i n e a r  R e g r e s s i o n  M o d e l  P i p e l i n e  D i a g r a m
+V i s u a l i z a t i o n  o f  H i s t o r i c a l  o i l s e e d  p r i c e  d a t a s e t  
+P r e p r o c e s s e d  O i l s e e d  p r i c e  f e a t u r e  d i s t r i b u t i o n  
+F e a t u r e  C o r r e l a t i o n  h e a t m a p  f o r  p o s t  p r o c e s s i n g  
+A c t u a l  v s  P r e d i c t e d  P r i c e  P l o t  
+R e s i d u a l  P l o t  f o r  L i n e a r  R e g r e s s i o n
+4 . 1
+4 . 2
+4 . 3
+4 . 4  a )
+4 . 4  b )
+4 . 5
+4 . 6  a )
+4 . 6  b )
+5 . 1
+5 . 2
+5 . 3 . 1
+5 . 3 . 2
+5 . 3 . 4
+5 . 3 . 6  a )
+5 . 3 . 6  b )
+--- Page 7 ---
+v i i
+A B B R E V I A T I O N
+A P I  C S V
+G U I
+L A S S O
+L R  M A E
+M C X  M S E
+N C D E X
+O L S
+R M S E  R ²
+L I S T  O F  A B B R E V I A T I O N S
+D E F I N I T I O N
+A p p l i c a t i o n  P r o g r a m m i n g  I n t e r f a c e  C o m m a - S e p a r a t e d  V a l u e s
+G r a p h i c a l  U s e r  I n t e r f a c e
+L e a s t  A b s o l u t e  S h r i n k a g e  a n d  S e l e c t i o n  O p e r a t o r  L i n e a r  R e g r e s s i o n
+M e a n  A b s o l u t e  E r r o r
+M u l t i  C o m m o d i t y  E x c h a n g e
+M e a n  S q u a r e d  E r r o r
+N a t i o n a l  C o m m o d i t y  a n d  D e r i v a t i v e s  E x c h a n g e  O r d i n a r y  L e a s t  S q u a r e s
+R o o t  M e a n  S q u a r e d  E r r o r
+C o e f f i c i e n t  o f  D e t e r m i n a t i o n
+--- Page 8 ---
+v i i i
+A B S T R A C T
+T h e  p r i m a r y  s o u r c e s  o f  o i l s e e d  c o m m o d i t i e s  i n  I n d i a  a r e  t h e  t h r e e  m a i n  t y p e s  o f
+o i l  t h a t  a r e  p r o d u c e d .  T h e s e  i n c l u d e  g r o u n d n u t ,  m u s t a r d ,  s o y b e a n  a n d  s u n f l o w e r .
+A l l  o f  t h e s e  c o m m o d i t i e s  h a v e  a  s i g n i f i c a n t  i m p a c t  o n  t h e  o v e r a l l  c r o p  e c o n o m y
+o f  I n d i a .  A s  s u c h ,  t h e  p r i c e s  o f  o i l s e e d  c o m m o d i t y  f u t u r e s  c a n  e x p e r i e n c e  v e r y
+v o l a t i l e  p r i c e  m o v e m e n t s ,  t h e r e b y  c r e a t i n g  a  v e r y  h i g h  d e g r e e  o f  f i n a n c i a l  a n d
+c o m m o d i t y  m a r k e t  r i s k  t o  b o t h  a g r i c u l t u r a l  p r o d u c e r s  a n d  t r a d e r s  a s  w e l l  a s  a g r i -
+b u s i n e s s e s .  T h i s  r e s u l t s  i n  t h e  n e e d  f o r  a c c u r a t e  p r i c e  f o r e c a s t s  i n  o r d e r  t o  a i d  i n
+t h e  p r o p e r  d e v e l o p m e n t  o f  e f f e c t i v e  h e d g i n g  s t r a t e g i e s .
+T h e  m a i n  g o a l  o f  t h i s  p r o j e c t  w a s  t o  d e v e l o p  a  p r e d i c t i v e  f r a m e w o r k  t h a t  w o u l d
+a l l o w  t r a d e r s  a n d  f a r m i n g  b u s i n e s s  o w n e r s  t o  m a k e  b e t t e r - i n f o r m e d  h e d g i n g
+d e c i s i o n s  f o r  o i l s e e d  c o m m o d i t e s .  T h e  p r e d i c t i v e  f r a m e w o r k  w a s  a c c o m p l i s h e d
+t h r o u g h  t h e  u s e  o f  a  m a c h i n e - l e a r n i n g  t e c h n i q u e s ,  S p e c i f i c a l l y  w e  a p p l i e d  a
+L i n e a r  R e g r e s s i o n  a p p r o a c h  t o  p r e d i c t i n g  o i l s e e d  c o m m o d i t y  f u t u r e s  p r i c e s .
+I n  o r d e r  t o  t r a i n  a n d  v a l i d a t e  t h e  p r e d i c t i v e  f r a m e w o r k ,  t h r e e  d i s t i n c t  s o u r c e s  o f
+h i s t o r i c a l  p r i c e  d a t a  w e r e  o b t a i n e d  ( M u l t i  C o m m o d i t y  E x c h a n g e  ( M C X ) ,
+N a t i o n a l  C o m m o d i t y  a n d  D e r i v a t i v e s  E x c h a n g e  ( N C D E X ) ,  e t c . ) .  W e  a l s o
+a p p l i e d  s e v e r a l  k e y  f e a t u r e s  w h i c h  i n c l u d e ;  H i s t o r i c a l  P r i c e s ,  V o l u m e  o f  T r a d e
+t h e  S e v e n  M o n t h  S e a s o n a l i t y  I n d e x ,  a n d  M a c r o e c o n o m i c  D a t a .  W i t h  t h e s e
+f e a t u r e s  w e  t r a i n e d  t h e  L i n e a r  R e g r e s s i o n  S y s t e m .
+O u r  r e s u l t s  i n d i c a t e  t h a t  w e  a c h i e v e  s i g n i f i c a n t  p r e d i c t i v e  c a p a b i l i t y  o f  t h e
+L i n e a r  R e g r e s s i o n  m o d e l  w i t h  a n  M A E  o f  4 . 2 3 ,  R M S E  o f  5 . 9 1 ,  a n d  a n  R ²  o f . 8 7 .
+B a s e d  o n  t h e  r e s u l t s ,  w e  d e v e l o p e d  a  u s e r - f r i e n d l y  w e b - b a s e d  i n t e r f a c e  w h i c h
+p r o v i d e d  a g r i c u l t u r a l  t r a d e r s  a n d  g r o w e r s  t h e  a b i l i t y  t o  i n p u t  c u r r e n t  m a r k e t
+p a r a m e t e r s  a n d  o b t a i n  p r i c e  f o r e c a s t s  a n d  h e d g i n g  r e c o m m e n d a t i o n s .  I t  a p p e a r s
+t h a t  t h e  p r o p o s e d  f r a m e w o r k  r e p r e s e n t s  a  v a l i d  a n d  e f f e c t i v e  m e t h o d  t o  b e  u s e d
+b y  t h o s e  i n v o l v e d  i n  t h e  o i l s e e d  c o m m o d i t y  m a r k e t s  f o r  r i s k  m i t i g a t i o n  a n d
+m a k i n g  b e t t e r - i n f o r m e d  a g r i c u l t u r a l  d e c i s i o n s .
+--- Page 9 ---
+i x
+G o a l  8  –  D e c e n t  W o r k  &  E c o n o m i c  G r o w t h :
+P r o m o t e  s u s t a i n e d  a n d  i n c l u s i v e  e c o n o m i c  g r o w t h ,  f u l l  a n d  p r o d u c t i v e  e m p l o y m e n t ,  a n d
+d e c e n t  w o r k  f o r  a l l .
+T h i s  p r o j e c t  u s e s  d a t a - d r i v e n  t e c h n o l o g i e s  t o  t r a n s f o r m  a g r i c u l t u r a l  c o m m o d i t y  p r i c e
+r i s k  m a n a g e m e n t  t h r o u g h  m a c h i n e  l e a r n i n g ,  r e g r e s s i o n  m o d e l i n g  a n d  c o m m o d i t y
+a n a l y t i c s ,  t h e r e b y  c r e a t i n g  a  s t a b l e  e c o n o m y  i n  s u p p o r t  o f  c o m m o d i t y  t r a d e r s ,  f a r m e r s
+a n d  f i n a n c i a l  i n s t i t u t i o n s .  B y  e s t a b l i s h i n g  a n  a u t o m a t e d  h e d g i n g  a d v i s o r y  s e r v i c e ,
+a g r i c u l t u r a l  c o m m u n i t i e s  i n  r u r a l  a n d  s e m i - u r b a n  a r e a s  w i l l  h a v e  a c c e s s  t o  i n c l u s i v e
+f i n a n c i a l  t o o l s .  T h i s  w o r k  a l i g n s  w i t h  U N  S D G  T a r g e t  8 . 2  a s  i t  e n c o u r a g e s  h i g h e r - v a l u e
+e c o n o m i c  a c t i v i t y .
+G o a l  2  –  Z e r o  H u n g e r :
+E n d  h u n g e r ,  a c h i e v e  f o o d  s e c u r i t y  a n d  i m p r o v e d  n u t r i t i o n  a n d  p r o m o t e  s u s t a i n a b l e
+a g r i c u l t u r e .
+I n  s u p p o r t i n g  s m a l l h o l d e r  f a r m e r s  a n d  a g r i b u s i n e s s e s  b y  a l l o w i n g  f o r  a c c u r a t e
+p r i c i n g  p r e d i c t i o n s  o f  o i l s e e d  c o m m o d i t i e s ,  f a r m e r s  w i l l  m a k e  i n f o r m e d  d e c i s i o n s
+r e g a r d i n g  t h e i r  c r o p p i n g  a n d  s e l l i n g  o f  c r o p s .  T h e  a b i l i t y  t o  p l a n  w i l l  r e d u c e  t h e i r
+f i n a n c i a l  u n c e r t a i n t y  a n d  c o n t r i b u t e  t o  s t a b l e  a g r i c u l t u r a l  i n c o m e s  a n d  i m p r o v e d
+d i s t r i b u t i o n  o f  f o o d .
+U s i n g  t h e  M L  f o r e c a s t i n g  m o d e l  i n  a g r i c u l t u r a l  m a r k e t s  e m p o w e r s  p r o d u c e r s  t o
+u t i l i z e  s o u n d  h e d g i n g  t e c h n i q u e s ,  w h i c h  d e c r e a s e  t h e  r i s k  o f  l o s i n g  i n c o m e  a n d
+e x p e r i e n c i n g  f o o d  i n s e c u r i t y .  T h e  i n i t i a t i v e  s u p p o r t s  T a r g e t  2 . 3  o f  t h e  U N  S D G s
+w h i c h  s e e k s  t o  d o u b l e  a g r i c u l t u r a l  p r o d u c t i v i t y  a n d  i n c o m e s  o f  s m a l l - s c a l e  f o o d
+p r o d u c e r s .
+R A T I O N A L E  F O R  S D G  T A R G E T S
+--- Page 10 ---
+x
+C H A P T E R  1
+I N T R O D U C T I O N
+1 . 1  I N T R O D U C T I O N
+I n d i a  i s  o n e  o f  t h e  w o r l d ' s  l a r g e s t  p r o d u c e r s  a n d  c o n s u m e r s  o f  o i l s e e d s ,  w i t h
+c r o p s  s u c h  a s  g r o u n d n u t ,  m u s t a r d ,  s o y b e a n ,  a n d  s u n f l o w e r  f o r m i n g  t h e  b a c k b o n e
+o f  i t s  a g r i c u l t u r a l  o i l  e c o n o m y .  T h e s e  c o m m o d i t i e s  a r e  t r a d e d  h e a v i l y  o n
+d e r i v a t i v e  e x c h a n g e s  l i k e  t h e  M u l t i  C o m m o d i t y  E x c h a n g e  ( M C X )  a n d  N a t i o n a l
+C o m m o d i t y  a n d  D e r i v a t i v e s  E x c h a n g e  ( N C D E X ) ,  w h e r e  p r i c e  v o l a t i l i t y  p r e s e n t s
+s i g n i f i c a n t  f i n a n c i a l  r i s k s  t o  f a r m e r s ,  p r o c e s s o r s ,  a n d  t r a d e r s .  I n  r e c e n t  y e a r s ,
+f a c t o r s  s u c h  a s  m o n s o o n  v a r i a b i l i t y ,  g l o b a l  s u p p l y - d e m a n d  i m b a l a n c e s ,  i m p o r t
+p o l i c i e s ,  a n d  c r u d e  o i l  p r i c e  f l u c t u a t i o n s  h a v e  m a d e  o i l s e e d  p r i c e  f o r e c a s t i n g
+i n c r e a s i n g l y  c o m p l e x .
+T h e  e m e r g e n c e  o f  m a c h i n e  l e a r n i n g  h a s  c r e a t e d  n e w  o p p o r t u n i t i e s  i n
+c o m m o d i t y
+p r i c e  f o r e c a s t i n g .  I n  t h i s  p r o j e c t ,  w e  e x p l o r e  t h e  a p p l i c a t i o n  o f  L i n e a r  R e g r e s s i o n
+—  a
+f u n d a m e n t a l  y e t  p o w e r f u l  s u p e r v i s e d  l e a r n i n g  t e c h n i q u e  —  t o  p r e d i c t  o i l s e e d
+f u t u r e s
+p r i c e s .  L i n e a r  R e g r e s s i o n  m o d e l s  t h e  r e l a t i o n s h i p  b e t w e e n  h i s t o r i c a l  p r i c e
+i n d i c a t o r s
+a n d  f u t u r e  p r i c e  o u t c o m e s ,  e n a b l i n g  s t a k e h o l d e r s  t o  a n t i c i p a t e  m a r k e t
+m o v e m e n t s
+w i t h  r e a s o n a b l e  a c c u r a c y .
+F u r t h e r m o r e ,  t h e  p r e d i c t e d  p r i c e  o u t p u t s  a r e  u s e d  t o  d e s i g n  e f f e c t i v e  h e d g i n g
+s t r a t e g i e s .  H e d g i n g  i n  c o m m o d i t y  m a r k e t s  i n v o l v e s  t a k i n g  o p p o s i n g  p o s i t i o n s  i n
+f u t u r e s  a n d  s p o t  m a r k e t s  t o  m i n i m i z e  t h e  a d v e r s e  e f f e c t s  o f  p r i c e
+f l u c t u a t i o n s .  B y
+i n t e g r a t i n g  p r i c e  p r e d i c t i o n  w i t h  h e d g i n g  a d v i s o r y  f u n c t i o n a l i t y ,  t h i s  p r o j e c t
+d e l i v e r s  a
+c o m p r e h e n s i v e  r i s k  m a n a g e m e n t  t o o l  f o r  o i l s e e d  m a r k e t  p a r t i c i p a n t s .
+T h e  s y s t e m  i n c l u d e s  a  w e b - b a s e d  i n t e r f a c e  w h e r e  u s e r s  c a n  i n p u t  p a r a m e t e r s
+s u c h
+a s  c u r r e n t  s p o t  p r i c e s ,  s e a s o n a l  i n d i c e s ,  a n d  v o l u m e  d a t a  t o  o b t a i n  p r e d i c t e d
+p r i c e s
+a l o n g  w i t h  c o r r e s p o n d i n g  h e d g i n g  r e c o m m e n d a t i o n s .  T h i s  d u a l  f u n c t i o n a l i t y
+m a k e s
+t h e  p l a t f o r m  v a l u a b l e  f o r  f a r m e r s ,  t r a d e r s ,  c o m m o d i t y  b r o k e r s ,  a n d  a g r i c u l t u r a l
+p o l i c y m a k e r s .
+--- Page 11 ---
+1 1
+v o l u m e s ,  s e a s o n a l  i n d i c e s ,  a n d  m a c r o e c o n o m i c  i n d i c a t o r s  t h r o u g h  a  w e b - b a s e d
+i n t e r f a c e .
+2 .  T o  g e n e r a t e  a n d  v i s u a l i z e  p r e d i c t e d  p r i c e  t r e n d s  o n  a n  i n t e r a c t i v e  d a s h b o a r d ,
+e n a b l i n g  b e t t e r  p r e p a r e d n e s s  a n d  d e c i s i o n - m a k i n g  f o r  t r a d e r s  a n d  f a r m e r s .  T o
+a c q u i r e  a n d  p r o c e s s  h i s t o r i c a l  o i l s e e d  p r i c e  d a t a s e t s ,  c a p t u r i n g  d a t a  a c r o s s
+m u l t i p l e  c r o p  c y c l e s  a n d  m a r k e t  c o n d i t i o n s .
+3 .  T o  i m p l e m e n t  a  h e d g i n g  s t r a t e g y  r e c o m m e n d a t i o n  e n g i n e  t h a t  u s e s  p r e d i c t e d
+p r i c e s  t o  a d v i s e  u s e r s  o n  o p t i m a l  h e d g e  r a t i o s  a n d  f u t u r e s  c o n t r a c t  p o s i t i o n s .  T o
+c o m p a r e  a n d  a n a l y z e  p r i c e  p r e d i c t i o n  a c c u r a c y  u s i n g  e v a l u a t i o n  m e t r i c s  s u c h  a s
+M A E ,  R M S E ,  a n d  R ² ,  p r o v i d i n g  q u a n t i t a t i v e  e v i d e n c e  o f  m o d e l  p e r f o r m a n c e .
+4 .  T o  i n t e g r a t e  t h e  p r i c e  p r e d i c t i o n  a n d  h e d g i n g  a d v i s o r y  m o d u l e s  i n t o  a  u n i f i e d ,
+u s e r - f r i e n d l y  w e b  p l a t f o r m  t h a t  d e l i v e r s  r e a l - t i m e  f o r e c a s t i n g  a n d  r i s k
+m a n a g e m e n t  t o o l s .
+1 .  T o  d e v e l o p  a  L i n e a r  R e g r e s s i o n - b a s e d  o i l s e e d  p r i c e  p r e d i c t i o n  m o d e l  t r a i n e d  o n
+h i s t o r i c a l  c o m m o d i t y  d a t a  f r o m  M C X  a n d  N C D E X  e x c h a n g e s ,  w i t h  t h e  g o a l  o f
+i m p r o v i n g  f o r e c a s t i n g  a c c u r a c y  f o r  m a j o r  o i l s e e d  v a r i e t i e s  i n  t h e  I n d i a n  m a r k e t .  T o
+a l l o w  d y n a m i c  u s e r  i n p u t  o f  m a r k e t  p a r a m e t e r s  s u c h  a s  s p o t  p r i c e s ,  t r a d i n g
+1 . 2  O B J E C T I V E S
+--- Page 12 ---
+1
+2
+C H A P T E R  2
+L I T E R A T U R E  R E V I E W
+1 .  K u m a r  e t  a l .  ( 2 0 2 2 ) ,  " C o m m o d i t y  P r i c e  F o r e c a s t i n g  U s i n g  M a c h i n e
+L e a r n i n g  M o d e l s " ,  I n t e r n a t i o n a l  J o u r n a l  o f  A g r i c u l t u r a l  E c o n o m i c s .
+K u m a r  e t  a l .  ( 2 0 2 2 )  i n v e s t i g a t e d  t h e  e f f e c t i v e n e s s  o f  m u l t i p l e  m a c h i n e  l e a r n i n g
+a l g o r i t h m s  i n c l u d i n g  L i n e a r  R e g r e s s i o n ,  R a n d o m  F o r e s t ,  a n d  S u p p o r t  V e c t o r
+R e g r e s s i o n  f o r  f o r e c a s t i n g  a g r i c u l t u r a l  c o m m o d i t y  p r i c e s .  T h e  s t u d y  f o u n d  t h a t
+L i n e a r
+R e g r e s s i o n  p r o v i d e d  c o m p e t i t i v e  a c c u r a c y  f o r  s h o r t - t e r m  p r e d i c t i o n s  w i t h  l o w e r
+c o m p u t a t i o n a l  o v e r h e a d .  H o w e v e r ,  t h e y  n o t e d  t h a t  t h e  m o d e l  s t r u g g l e d  t o  c a p t u r e
+s u d d e n  p r i c e  s h o c k s  c a u s e d  b y  p o l i c y  c h a n g e s  o r  e x t r e m e  w e a t h e r  e v e n t s ,
+r e c o m m e n d i n g  h y b r i d  m o d e l s  f o r  i m p r o v e d  r o b u s t n e s s  i n  s u c h  s c e n a r i o s .  [ 1 ]
+2 .  S h a r m a ,  R .  a n d  P a t e l ,  D .  ( 2 0 2 0 ) ,  " O i l s e e d  P r i c e  P r e d i c t i o n  u s i n g  R e g r e s s i o n
+T e c h n i q u e s " ,  J o u r n a l  o f  A g r i c u l t u r a l  D a t a  S c i e n c e .
+S h a r m a  a n d  P a t e l  ( 2 0 2 0 )  a p p l i e d  m u l t i p l e  l i n e a r  r e g r e s s i o n  t o  p r e d i c t  g r o u n d n u t  a n d
+m u s t a r d  s e e d  p r i c e s  i n  I n d i a  u s i n g  v a r i a b l e s  s u c h  a s  r a i n f a l l  i n d e x ,  i m p o r t  v o l u m e s ,
+a n d  g l o b a l  c r u d e  o i l  p r i c e s .  T h e i r  r e s u l t s  d e m o n s t r a t e d  a n  R ²  o f  0 . 8 3 ,
+c o n f i r m i n g
+s i g n i f i c a n t  l i n e a r  r e l a t i o n s h i p s  b e t w e e n  t h e  c h o s e n  f e a t u r e s  a n d  c o m m o d i t y  p r i c e s .  A
+k e y  l i m i t a t i o n  w a s  t h e  r e l i a n c e  o n  m a c r o e c o n o m i c  v a r i a b l e s  t h a t  a r e  n o t  a l w a y s
+a v a i l a b l e  i n  r e a l - t i m e ,  l i m i t i n g  t h e  m o d e l ' s  u t i l i t y  f o r  l i v e  t r a d i n g  a p p l i c a t i o n s .  [ 2 ]
+3 .  G u p t a ,  A .  a n d  V e r m a ,  S .  ( 2 0 2 1 ) ,  " H e d g i n g  E f f i c i e n c y  i n  I n d i a n
+C o m m o d i t y  M a r k e t s " ,  F i n a n c e  a n d  E c o n o m i c s  R e v i e w .
+G u p t a  a n d  V e r m a  ( 2 0 2 1 )  a n a l y z e d  h e d g i n g  e f f e c t i v e n e s s  a c r o s s  s e v e r a l  a g r i c u l t u r a l
+c o m m o d i t i e s  l i s t e d  o n  N C D E X .  T h e i r  s t u d y  u s e d  O L S  r e g r e s s i o n  t o  d e t e r m i n e
+o p t i m a l  h e d g e  r a t i o s  a n d  f o u n d  t h a t  t h e  e f f e c t i v e n e s s  v a r i e d  s i g n i f i c a n t l y  a c r o s s
+c o m m o d i t i e s  a n d  t i m e  h o r i z o n s .  T h e y  h i g h l i g h t e d  t h e  n e e d  f o r  d y n a m i c  h e d g i n g
+m o d e l s  t h a t  a d a p t  t o  c h a n g i n g  m a r k e t  c o n d i t i o n s ,  n o t i n g  t h a t  s t a t i c  O L S - b a s e d
+h e d g e s  t e n d  t o  u n d e r p e r f o r m  d u r i n g  p e r i o d s  o f  h i g h  v o l a t i l i t y .  [ 3 ]
+4 .  M e h t a ,  P . ,  J o s h i ,  N .  a n d  I y e r ,  R .  ( 2 0 2 1 ) ,  " P r e d i c t i v e  A n a l y t i c s  f o r  F u t u r e s
+M a r k e t s :  A  C a s e  S t u d y  o n  S o y b e a n  P r i c e s " ,  I n d i a n  C o n f e r e n c e  o n  A g r i c u l t u r a l
+A n a l y t i c s .
+--- Page 13 ---
+1 3
+M e h t a  e t  a l .  ( 2 0 2 1 )  p r o p o s e d  a  p r e d i c t i v e  a n a l y t i c s  f r a m e w o r k  u s i n g  l i n e a r  a n d  p o l y n o m i a l
+r e g r e s s i o n  f o r  s o y b e a n  f u t u r e s  p r i c e s  o n  M C X .  T h e i r  m u l t i - m o d e l  c o m p a r i s o n  r e v e a l e d  t h a t
+l i n e a r  r e g r e s s i o n  p r o v i d e d  t h e  b e s t  i n t e r p r e t a b i l i t y  w h i l e  m a i n t a i n i n g  a c c e p t a b l e  p r e d i c t i o n
+e r r o r s  f o r  p r a c t i c a l  t r a d i n g  d e c i s i o n s .  N o n e t h e l e s s ,  t h e y  o b s e r v e d  t h a t  t h e  m o d e l ' s
+p e r f o r m a n c e  d e g r a d e d  d u r i n g  h a r v e s t  s e a s o n s  d u e  t o  s u d d e n  s u p p l y  c h a n g e s ,  s u g g e s t i n g  t h e
+n e e d  f o r  s e a s o n a l l y  a d j u s t e d  m o d e l s .  [ 4 ]
+5 .  R a o ,  K .  a n d  K r i s h n a n ,  M .  ( 2 0 2 3 ) ,  " E n s e m b l e  M e t h o d s  f o r  A g r i c u l t u r a l  P r i c e
+P r e d i c t i o n " ,  I E E E  T r a n s a c t i o n s  o n  C o m p u t a t i o n a l  F i n a n c e .
+R a o  a n d  K r i s h n a n  ( 2 0 2 3 )  i m p l e m e n t e d  a n  e n s e m b l e  o f  r e g r e s s i o n  m o d e l s  i n c l u d i n g
+L i n e a r  R e g r e s s i o n ,  R i d g e ,  a n d  L A S S O  t o  p r e d i c t  o i l s e e d  p r i c e s  w i t h  i m p r o v e d
+g e n e r a l i z a t i o n .  T h e i r  e n s e m b l e  a p p r o a c h  r e d u c e d  p r e d i c t i o n  v a r i a n c e  a n d  i m p r o v e d
+R M S E  b y  1 8 %  c o m p a r e d  t o  s t a n d a l o n e  l i n e a r  r e g r e s s i o n .  A  n o t a b l e  d i s a d v a n t a g e
+w a s  t h e  i n c r e a s e d  c o m p u t a t i o n a l  c o s t  a n d  t h e  r e q u i r e m e n t  f o r  l a r g e r  t r a i n i n g
+d a t a s e t s ,  m a k i n g  d e p l o y m e n t  i n  l o w - r e s o u r c e  e n v i r o n m e n t s  c h a l l e n g i n g .  [ 5 ]
+6 .  P a t e l ,  H .  a n d  S h a h ,  B .  ( 2 0 2 0 ) ,  " P r i c e  V o l a t i l i t y  M o d e l i n g  i n  I n d i a n  O i l s e e d
+M a r k e t s " ,  J o u r n a l  o f  C o m m o d i t y  M a r k e t s .
+P a t e l  a n d  S h a h  ( 2 0 2 0 )  c o m b i n e d  r e g r e s s i o n  a n a l y s i s  w i t h  G A R C H  v o l a t i l i t y  m o d e l s
+t o  c h a r a c t e r i z e  a n d  p r e d i c t  p r i c e  v o l a t i l i t y  i n  I n d i a n  o i l s e e d  m a r k e t s .  T h e i r  r e s u l t s
+s h o w e d  t h a t  i n c o r p o r a t i n g  v o l a t i l i t y  e s t i m a t e s  i n t o  h e d g i n g  m o d e l s  s i g n i f i c a n t l y
+i m p r o v e d  h e d g e  e f f e c t i v e n e s s .  H o w e v e r ,  t h e  c o m b i n e d  m o d e l  r e q u i r e d  e x p e r t
+c a l i b r a t i o n  a n d  w a s  s e n s i t i v e  t o  t h e  c h o i c e  o f  h i s t o r i c a l  w i n d o w ,  l i m i t i n g  i t s
+a p p l i c a b i l i t y  f o r  a u t o m a t e d  a d v i s o r y  s y s t e m s  w i t h o u t  h u m a n  o v e r s i g h t .  [ 6 ]
+7 .  S i n g h ,  T .  a n d  A g a r w a l ,  P .  ( 2 0 2 2 ) ,  " D e e p  L e a r n i n g  v s .  R e g r e s s i o n  f o r  C o m m o d i t y
+P r i c e  F o r e c a s t i n g " ,  I n t e r n a t i o n a l  C o n f e r e n c e  o n  F i n a n c i a l  A I .
+S i n g h  a n d  A g a r w a l  ( 2 0 2 2 )  c o n d u c t e d  a  c o m p a r a t i v e  s t u d y  b e t w e e n  d e e p  l e a r n i n g
+a r c h i t e c t u r e s  a n d  c l a s s i c a l  r e g r e s s i o n  m o d e l s  f o r  o i l s e e d  p r i c e  f o r e c a s t i n g .  T h e i r
+f i n d i n g s  i n d i c a t e d  t h a t  w h i l e  d e e p  l e a r n i n g  m o d e l s  a c h i e v e d  m a r g i n a l l y  b e t t e r
+a c c u r a c y ,  L i n e a r  R e g r e s s i o n  o f f e r e d  s i g n i f i c a n t l y  b e t t e r  i n t e r p r e t a b i l i t y  a n d  r e q u i r e d
+f a r  l e s s  t r a i n i n g  d a t a .  T h e y  c o n c l u d e d  t h a t  f o r  m a r k e t s  w i t h  l i m i t e d  d a t a  a v a i l a b i l i t y ,
+r e g r e s s i o n  m o d e l s  r e m a i n  p r e f e r r e d  f o r  p r a c t i c a l  d e p l o y m e n t .  [ 7 ]
+8 .  N a i r ,  V .  a n d  B o s e ,  S .  ( 2 0 2 3 ) ,  " S a t e l l i t e  R e m o t e  S e n s i n g  D a t a  f o r  A g r i c u l t u r a l  P r i c e
+F o r e c a s t i n g " ,  R e m o t e  S e n s i n g  A p p l i c a t i o n s  J o u r n a l .
+--- Page 14 ---
+1 4
+N a i r  a n d  B o s e  ( 2 0 2 3 )  e x p l o r e d  t h e  i n t e g r a t i o n  o f  s a t e l l i t e - d e r i v e d  v e g e t a t i o n  i n d i c e s  ( N D V I )
+a s  i n p u t  f e a t u r e s  f o r  l i n e a r  r e g r e s s i o n - b a s e d  c r o p  p r i c e  p r e d i c t i o n  m o d e l s .  T h e i r  r e s u l t s
+s h o w e d  a  m o d e r a t e  i m p r o v e m e n t  i n  p r e d i c t i o n  a c c u r a c y  w h e n  s a t e l l i t e  d a t a  w a s  i n c l u d e d
+a l o n g s i d e  t r a d i t i o n a l  m a r k e t  i n d i c a t o r s .  T h e  p r i m a r y  l i m i t a t i o n  w a s  t h e  h i g h  c o s t  a n d
+c o m p l e x i t y  o f  a c q u i r i n g  a n d  p r o c e s s i n g  s a t e l l i t e  i m a g e r y  i n  r e a l - t i m e  f o r  c o m m o d i t y  t r a d i n g
+a p p l i c a t i o n s .  [ 8 ]
+9 .  C h a k r a b o r t y ,  D .  a n d  M a n d a l ,  R .  ( 2 0 2 4 ) ,  " R i s k  M a n a g e m e n t  i n  I n d i a n  C o m m o d i t y
+D e r i v a t i v e s :  A  M a c h i n e  L e a r n i n g  P e r s p e c t i v e " ,  J o u r n a l  o f  F i n a n c i a l  R i s k  M a n a g e m e n t .
+C h a k r a b o r t y  a n d  M a n d a l  ( 2 0 2 4 )  i n v e s t i g a t e d  t h e  a p p l i c a t i o n  o f  m a c h i n e  l e a r n i n g
+m o d e l s ,  i n c l u d i n g  L i n e a r  R e g r e s s i o n  a n d  G r a d i e n t  B o o s t i n g ,  f o r  i m p r o v i n g  h e d g e
+r a t i o  e s t i m a t i o n  i n  I n d i a n  c o m m o d i t y  d e r i v a t i v e s  m a r k e t s .  T h e i r  a n a l y s i s  s h o w e d  t h a t
+M L - d e r i v e d  h e d g e  r a t i o s  o u t p e r f o r m e d  c o n v e n t i o n a l  O L S  r a t i o s  i n  r e d u c i n g  p o r t f o l i o
+v a r i a n c e .  T h e y  a l s o  n o t e d  t h a t  r e g u l a t o r y  d a t a  l i m i t a t i o n s  p o s e d  c h a l l e n g e s  f o r
+r e a l - t i m e  m o d e l  u p d a t i n g .  [ 9 ]
+1 0 .  M i s h r a ,  A .  a n d  D a s ,  P .  ( 2 0 2 4 ) ,  " P r i c e  F o r e c a s t i n g  f o r  M u s t a r d  a n d  G r o u n d n u t  u s i n g
+R e g r e s s i o n  A n a l y s i s " ,  I n d i a n  J o u r n a l  o f  A g r i c u l t u r a l  E c o n o m i c s .
+M i s h r a  a n d  D a s  ( 2 0 2 4 )  p e r f o r m e d  r e g r e s s i o n - b a s e d  p r i c e  f o r e c a s t i n g  f o r  m u s t a r d
+a n d  g r o u n d n u t  c o m m o d i t i e s  u s i n g  d a t a  f r o m  N C D E X  s p a n n i n g  1 0  y e a r s .  T h e i r  l i n e a r
+r e g r e s s i o n  m o d e l s  a c h i e v e d  s a t i s f a c t o r y  p r e d i c t i o n  a c c u r a c y  w i t h  R ²  a b o v e  0 . 8 5  f o r
+b o t h  c r o p s .  H o w e v e r ,  c h a l l e n g e s  s u c h  a s  d a t a  q u a l i t y  i n c o n s i s t e n c i e s ,  m i s s i n g
+v a l u e s  d u r i n g  m a r k e t  h o l i d a y s ,  a n d  s t r u c t u r a l  b r e a k s  d u e  t o  g o v e r n m e n t  p o l i c y
+i n t e r v e n t i o n s  w e r e  c i t e d  a s  f a c t o r s  a f f e c t i n g  l o n g - t e r m  m o d e l  r e l i a b i l i t y .  [ 1 0 ]
+T h e  l i t e r a t u r e  r e v i e w  h i g h l i g h t s  t h e  s t r e n g t h s  a n d  w e a k n e s s e s  o f  v a r i o u s  r e g r e s s i o n  a n d
+m a c h i n e  l e a r n i n g  a p p r o a c h e s  f o r  c o m m o d i t y  p r i c e  f o r e c a s t i n g  a n d  h e d g i n g  s t r a t e g y  d e s i g n .
+W h i l e  L i n e a r  R e g r e s s i o n  r e m a i n s  a  h i g h l y  i n t e r p r e t a b l e  a n d  c o m p u t a t i o n a l l y  e f f i c i e n t
+b a s e l i n e ,  c h a l l e n g e s  r e l a t e d  t o  n o n - l i n e a r i t y ,  v o l a t i l i t y ,  a n d  r e a l - t i m e  d a t a  a v a i l a b i l i t y  p e r s i s t .
+T o  a d d r e s s  t h e s e  g a p s ,  t h i s  s t u d y  p r o p o s e s  a n  i n t e g r a t e d  L i n e a r  R e g r e s s i o n - b a s e d  f r a m e w o r k
+t h a t  c o m b i n e s  o i l s e e d  p r i c e  f o r e c a s t i n g  w i t h  h e d g i n g  a d v i s o r y  f u n c t i o n a l i t y .  B y  t r a i n i n g  t h e
+m o d e l  o n  c o m p r e h e n s i v e  h i s t o r i c a l  d a t a s e t s  f r o m  M C X  a n d  N C D E X  a n d  i n c o r p o r a t i n g  k e y
+a g r i c u l t u r a l  a n d  m a c r o e c o n o m i c  f e a t u r e s ,  o u r  a p p r o a c h  a i m s  t o  i m p r o v e  b o t h  p r e d i c t i o n
+a c c u r a c y  a n d  p r a c t i c a l  u s a b i l i t y  f o r  c o m m o d i t y  m a r k e t  p a r t i c i p a n t s .
+--- Page 15 ---
+1 5
+C H A P T E R  3  S Y S T E M
+A N A L Y S I S
+3 . 2  P R O P O S E D  S Y S T E M
+3 . 1 . 1  L i m i t a t i o n s  o f  E x i s t i n g  S y s t e m
+T h e  c u r r e n t  c o m m o d i t y  p r i c e  f o r e c a s t i n g  s y s t e m s  p r i m a r i l y  d e p e n d  o n  u n i v a r i a t e
+t i m e - s e r i e s  m o d e l s  t h a t  c o n s i d e r  o n l y  h i s t o r i c a l  p r i c e s ,  o f t e n  i g n o r i n g  i m p o r t a n t
+e x p l a n a t o r y  v a r i a b l e s  s u c h  a s  r a i n f a l l ,  g l o b a l  e d i b l e  o i l  p r i c e s ,  a n d  g o v e r n m e n t  p o l i c y
+i n d i c a t o r s .  T h e s e  m o d e l s ,  w h i l e  c o m p u t a t i o n a l l y  s i m p l e ,  m a y  p r o d u c e  i n a c c u r a t e
+p r e d i c t i o n s  w h e n  e x t e r n a l  s h o c k s  o r  s t r u c t u r a l  m a r k e t  c h a n g e s  o c c u r .  A d d i t i o n a l l y ,
+t h e y  a r e  n o t  d e s i g n e d  f o r  r e a l - t i m e  u s e r  i n t e r a c t i o n ,  l i m i t i n g  t h e i r  u t i l i t y  f o r  d a y - t o - d a y
+t r a d i n g  d e c i s i o n s .
+I n  t e r m s  o f  h e d g i n g  a n a l y s i s ,  t r a d i t i o n a l  O L S - b a s e d  m e t h o d s  a r e  s t a t i c  a n d  r e q u i r e
+m a n u a l  r e c a l i b r a t i o n  a s  m a r k e t  c o n d i t i o n s  e v o l v e .  E x i s t i n g  t o o l s  a r e  t y p i c a l l y
+a v a i l a b l e  o n l y  t h r o u g h  e x p e n s i v e  p r o f e s s i o n a l  p l a t f o r m s  o r  r e q u i r e  s p e c i a l i z e d
+e c o n o m e t r i c  s o f t w a r e  k n o w l e d g e ,  m a k i n g  t h e m  i n a c c e s s i b l e  t o  s m a l l h o l d e r  f a r m e r s
+a n d  r u r a l  c o m m o d i t y  t r a d e r s .  T h e  a b s e n c e  o f  a n  i n t e g r a t e d ,  a u t o m a t e d  s y s t e m  f o r
+b o t h  p r i c e  p r e d i c t i o n  a n d  h e d g i n g  r e c o m m e n d a t i o n  r e p r e s e n t s  a  s i g n i f i c a n t  g a p  i n
+t h e  c u r r e n t  l a n d s c a p e  o f  a g r i c u l t u r a l  r i s k  m a n a g e m e n t  t o o l s .
+3 . 1  E X I S T I N G  S Y S T E M
+T h e  e x i s t i n g  s y s t e m s  f o r  o i l s e e d  p r i c e  p r e d i c t i o n  l a r g e l y  r e l y  o n  t r a d i t i o n a l  e c o n o m e t r i c
+m o d e l s  a n d  t i m e - s e r i e s  a n a l y s i s  t o o l s .  C o m m o n l y  u s e d  a p p r o a c h e s  i n c l u d e  A R I M A  ( A u t o -
+R e g r e s s i v e  I n t e g r a t e d  M o v i n g  A v e r a g e )  a n d  i t s  v a r i a n t s ,  w h i c h  m o d e l  p r i c e  m o v e m e n t s
+b a s e d  o n  h i s t o r i c a l  p r i c e  s e q u e n c e s .  W h i l e  t h e s e  m e t h o d s  a r e  w e l l - e s t a b l i s h e d  i n  f i n a n c i a l
+e c o n o m i c s ,  t h e y  o f t e n  f a i l  t o  c a p t u r e  t h e  c o m p l e x  m u l t i - v a r i a b l e  r e l a t i o n s h i p s  t h a t  d r i v e
+o i l s e e d  c o m m o d i t y  p r i c e s ,  i n c l u d i n g  w e a t h e r  p a t t e r n s ,  i m p o r t - e x p o r t  v o l u m e s ,  a n d
+m a c r o e c o n o m i c  f a c t o r s .
+S i m i l a r l y ,  i n  t h e  d o m a i n  o f  h e d g i n g  s t r a t e g y  d e s i g n ,  t r a d i t i o n a l  m e t h o d s  r e l y  o n  s t a t i c
+O r d i n a r y  L e a s t  S q u a r e s  ( O L S )  h e d g e  r a t i o s  c o m p u t e d  o v e r  f i x e d  h i s t o r i c a l  w i n d o w s .
+T h e s e  s t a t i c  r a t i o s  d o  n o t  a d a p t  t o  c h a n g i n g  m a r k e t  d y n a m i c s ,  m a k i n g  t h e m  l e s s
+e f f e c t i v e  d u r i n g  p e r i o d s  o f  s t r u c t u r a l  p r i c e  s h i f t s  o r  h e i g h t e n e d  v o l a t i l i t y .  M a n u a l
+a n a l y s i s  b y  c o m m o d i t y  a n a l y s t s  i s  t i m e - c o n s u m i n g  a n d  i n a c c e s s i b l e  t o  s m a l l - s c a l e
+f a r m e r s  a n d  t r a d e r s  w h o  l a c k  t h e  r e s o u r c e s  f o r  p r o f e s s i o n a l  a d v i s o r y  s e r v i c e s .
+--- Page 16 ---
+1 6
+3 . 2 . 1  A d v a n t a g e s  o f  P r o p o s e d  S y s t e m
+1 .  E n h a n c e d  A c c u r a c y :  L i n e a r  R e g r e s s i o n  w i t h  c a r e f u l l y  e n g i n e e r e d  f e a t u r e s  i m p r o v e s
+p r i c e  f o r e c a s t i n g  b y  c a p t u r i n g  m u l t i - v a r i a b l e  r e l a t i o n s h i p s  i n  o i l s e e d  m a r k e t s .
+2 .  C o m m o d i t y - S p e c i f i c  F o r e c a s t i n g :  T r a i n e d  o n  M C X  a n d  N C D E X  d a t a  f o r  m a j o r
+I n d i a n  o i l s e e d s ,  o f f e r i n g  t a i l o r e d  i n s i g h t s  f o r  d o m e s t i c  m a r k e t  p a r t i c i p a n t s .
+3 .  R e a l - T i m e  V i s u a l i z a t i o n :  A  u s e r - f r i e n d l y  w e b  i n t e r f a c e  e n a b l e s  r e a l - t i m e  i n p u t
+a n d  i m m e d i a t e  p r i c e  f o r e c a s t  v i s u a l i z a t i o n  o n  i n t e r a c t i v e  d a s h b o a r d s .
+4 .  A u t o m a t e d  H e d g i n g  A d v i c e :  A u t o m a t i c a l l y  c o m p u t e s  o p t i m a l  h e d g e  r a t i o s  a n d
+r e c o m m e n d s  f u t u r e s  p o s i t i o n s  b a s e d  o n  p r e d i c t e d  p r i c e  m o v e m e n t s .
+5 .  B e f o r e - a n d - A f t e r  C o m p a r i s o n :  E n a b l e s  a c c u r a t e  r i s k  a s s e s s m e n t  b y  a n a l y z i n g
+h e d g e d  v e r s u s  u n h e d g e d  p o r t f o l i o  p e r f o r m a n c e  o v e r  t i m e .
+6 .  T i m e  E f f i c i e n c y :  A u t o m a t e s  b o t h  p r e d i c t i o n  a n d  h e d g i n g  a n a l y s i s ,  s i g n i f i c a n t l y
+r e d u c i n g  t h e  t i m e  r e q u i r e d  f o r  m a r k e t  d e c i s i o n - m a k i n g .
+7 .  S c a l a b l e  A r c h i t e c t u r e :  C a n  b e  e x t e n d e d  t o  i n c l u d e  a d d i t i o n a l  c o m m o d i t i e s  o r
+a l t e r n a t i v e  M L  m o d e l s  w i t h  m i n i m a l  r e c o n f i g u r a t i o n .
+8 .  I m p r o v e d  R i s k  M a n a g e m e n t :  S u p p o r t s  f a r m e r s  a n d  t r a d e r s  w i t h  b e t t e r
+p l a n n i n g  f o r  p r i c e  r i s k  m i t i g a t i o n  t h r o u g h  t i m e l y  a n d  a c c u r a t e  i n f o r m a t i o n .
+T h e  p r o p o s e d  s y s t e m  i n t r o d u c e s  a  n o v e l ,  a u t o m a t e d  a p p r o a c h  f o r  o i l s e e d  p r i c e  p r e d i c t i o n  a n d
+h e d g i n g  s t r a t e g y  r e c o m m e n d a t i o n  u s i n g  L i n e a r  R e g r e s s i o n .  T h e  m o d e l  i s  t r a i n e d  o n  m u l t i -
+y e a r  h i s t o r i c a l  c o m m o d i t y  d a t a  s o u r c e d  f r o m  M C X  a n d  N C D E X ,  i n c o r p o r a t i n g  f e a t u r e s  s u c h
+a s  h i s t o r i c a l  p r i c e s ,  t r a d i n g  v o l u m e s ,  s e a s o n a l  i n d i c e s ,  i n t e r n a t i o n a l  c r u d e  o i l  p r i c e s ,  a n d
+r a i n f a l l  d a t a .  T h e  r e g r e s s i o n  m o d e l  e s t a b l i s h e s  q u a n t i t a t i v e  r e l a t i o n s h i p s  b e t w e e n  t h e s e  i n p u t
+v a r i a b l e s  a n d  f u t u r e  o i l s e e d  p r i c e s ,  e n a b l i n g  a c c u r a t e  a n d  i n t e r p r e t a b l e  p r i c e  f o r e c a s t s .
+F o r  h e d g i n g  s t r a t e g y  r e c o m m e n d a t i o n s ,  t h e  p r e d i c t e d  p r i c e s  a r e  u s e d  t o  c o m p u t e
+o p t i m a l  h e d g e  r a t i o s ,  i d e n t i f y i n g  t h e  p r o p o r t i o n  o f  a  c o m m o d i t y  p o s i t i o n  t h a t  s h o u l d
+b e  o f f s e t  i n  t h e  f u t u r e s  m a r k e t  t o  m i n i m i z e  r i s k .  T h e s e  r e c o m m e n d a t i o n s  a r e
+p r e s e n t e d  t o  t h e  u s e r  t h r o u g h  a  w e b - b a s e d  i n t e r f a c e  t h a t  a c c e p t s  r e a l - t i m e  m a r k e t
+i n p u t s  a n d  d e l i v e r s  b o t h  p r i c e  p r e d i c t i o n s  a n d  h e d g i n g  g u i d a n c e  i n  a n  i n t u i t i v e  f o r m a t .
+T h i s  d u a l - m o d u l e  i n t e g r a t i o n  o f  p r i c e  f o r e c a s t i n g  a n d  h e d g i n g  a d v i s o r y  e n s u r e s
+c o m p r e h e n s i v e  r i s k  m a n a g e m e n t  s u p p o r t  f o r  f a r m e r s ,  t r a d e r s ,  a n d  a g r i - b u s i n e s s e s .
+--- Page 17 ---
+1 7
+C H A P T E R  4
+ S Y S T E M  D E S I G N
+4 . 1  M E T H O D O L O G Y
+T h e  m e t h o d o l o g y  i s  s p l i t  i n t o  t w o  p h a s e s ,  c o r r e s p o n d i n g  t o  t h e  t w o  m o d u l e s  o f  t h e  s y s t e m .  I n  t h e
+f i r s t  p h a s e ,  o i l s e e d  p r i c e  p r e d i c t i o n  i s  c a r r i e d  o u t  b y  t r a i n i n g  a  L i n e a r  R e g r e s s i o n  m o d e l  o n  h i s t o r i c a l
+c o m m o d i t y  d a t a  f r o m  M C X  a n d  N C D E X  e x c h a n g e s .  T h i s  d a t a  i n c l u d e s  c r i t i c a l  m a r k e t  p a r a m e t e r s
+s u c h  a s  h i s t o r i c a l  p r i c e s ,  t r a d i n g  v o l u m e s ,  s e a s o n a l  i n d i c e s ,  i n t e r n a t i o n a l  c r u d e  o i l  p r i c e s ,  a n d  r a i n f a l l
+i n d i c e s .  T h e  d a t a  u n d e r g o e s  t h o r o u g h  p r e p r o c e s s i n g ,  i n c l u d i n g  h a n d l i n g  o f  m i s s i n g  v a l u e s ,
+n o r m a l i z a t i o n ,  a n d  f e a t u r e  e n g i n e e r i n g ,  t o  e n s u r e  c o m p a t i b i l i t y  w i t h  t h e  r e g r e s s i o n  m o d e l .  O n c e
+t r a i n e d ,  t h e  m o d e l  c a n  p r e d i c t  f u t u r e  o i l s e e d  p r i c e s  b a s e d  o n  c u r r e n t  o r  r e a l - t i m e  i n p u t  p a r a m e t e r s
+e n t e r e d  t h r o u g h  a  w e b  i n t e r f a c e .
+I n  t h e  s e c o n d  p h a s e ,  t h e  s y s t e m  e v a l u a t e s  h e d g i n g  s t r a t e g i e s  b a s e d  o n  t h e  p r e d i c t e d  p r i c e  o u t p u t s .
+U s i n g  t h e  p r e d i c t e d  f u t u r e s  a n d  s p o t  p r i c e s ,  t h e  s y s t e m c o m p u t e s  o p t i m a l  h e d g e  r a t i o s  a n d
+r e c o m m e n d s  s p e c i f i c  f u t u r e s  c o n t r a c t  p o s i t i o n s t o  m i n i m i z e  p r i c e  r i s k  e x p o s u r e .  T h e s e
+r e c o m m e n d a t i o n s  a r e  p r e s e n t e d  v i s u a l l y  o n t h e  p l a t f o r m ,  e n a b l i n g  u s e r s  t o  u n d e r s t a n d  t h e  f i n a n c i a l
+i m p a c t  o f  d i f f e r e n t  h e d g i n g a p p r o a c h e s .  T h i s  a l l o w s  f o r  a  q u a n t i t a t i v e  a n a l y s i s  o f  r i s k  r e d u c t i o n
+a c h i e v a b l e t h r o u g h  s y s t e m a t i c  h e d g i n g . T o g e t h e r ,  t h e  t w o  m o d u l e s  a l l o w  n o t  j u s t  p r e d i c t i o n  o f
+c o m m o d i t y  p r i c e s ,  b u t  a l s o p r o a c t i v e  a s s e s s m e n t  o f  t h e  p o t e n t i a l  f i n a n c i a l  r i s k  a n d  t h e  s t r a t e g i e s  t o
+m i t i g a t e  i t . T h e  i n t e g r a t i o n  o f  p r e d i c t i v e  m o d e l i n g  w i t h  h e d g i n g  a n a l y s i s  m a k e s  t h e  s y s t e m
+b o t h p r e v e n t i v e  a n d  e v a l u a t i v e  i n  n a t u r e .  F i g  4 . 1  ( a )  a n d  ( b )  r e p r e s e n t s  t h e  m e t h o d o l o g y o f  O i l s e e d
+P r i c e  P r e d i c t i o n  a n d  t h e  H e d g i n g  S t r a t e g y  A n a l y s i s  r e s p e c t i v e l y .
+--- Page 18 ---
+1 8
+F i g  4 . 2  S y s t e m  F l o w  D i a g r a m  ( a )  O i l s e e d  P r i c e  P r e d i c t i o n  ( b )  H e d g i n g
+S t r a t e g y  A n a l y s i s
+T h e  f i r s t  s t r e a m  i s  r e s p o n s i b l e  f o r  o i l s e e d  p r i c e  p r e d i c t i o n .  I t  s t a r t s  w i t h  t h e  c o l l e c t i o n  a n d
+p r e p r o c e s s i n g  o f  h i s t o r i c a l  c o m m o d i t y  d a t a  f r o m  M C X / N C D E X ,  f o l l o w e d  b y  t r a i n i n g  t h e
+L i n e a r  R e g r e s s i o n  m o d e l .  O n c e  t r a i n e d ,  t h e  s y s t e m  c a n  r e c e i v e  l i v e  i n p u t s  s u c h  a s  c u r r e n t
+s p o t  p r i c e s ,  s e a s o n a l  i n d i c e s ,  a n d  v o l u m e  d a t a ,  e i t h e r  f r o m  a  c o m m o d i t y  t r a d e r  o r  a n
+e x t e r n a l  m a r k e t  d a t a  A P I .  T h e  r e g r e s s i o n  m o d e l  u s e s  t h i s  i n p u t  t o  g e n e r a t e  p r e d i c t e d  f u t u r e
+p r i c e s .  T h e  s e c o n d  s t r e a m  h a n d l e s  h e d g i n g  s t r a t e g y  a n a l y s i s .  B a s e d  o n  p r e d i c t e d  p r i c e s ,  t h e
+s y s t e m  c o m p u t e s  h e d g e  r a t i o s  a n d  p r o v i d e s  a c t i o n a b l e  h e d g i n g  r e c o m m e n d a t i o n s .  T h e  r e s u l t
+i s  a  d e t a i l e d  r i s k  m a n a g e m e n t  r e p o r t ,  w h i c h  i n c l u d e s  r e c o m m e n d e d  h e d g e  r a t i o s ,  e s t i m a t e d
+r i s k  r e d u c t i o n  p e r c e n t a g e s ,  a n d  s u g g e s t e d  f u t u r e s  c o n t r a c t  p o s i t i o n s .  F i g  4 . 2  ( a )  a n d  ( b )
+r e p r e s e n t s  t h e  s y s t e m  f l o w  o f  O i l s e e d  P r i c e  P r e d i c t i o n  a n d  H e d g i n g  S t r a t e g y  A n a l y s i s
+r e s p e c t i v e l y .
+4 . 2  S Y S T E M  F L O W
+--- Page 19 ---
+1 9
+4 . 3  U S E - C A S E  D I A G R A M
+T h e  u s e  c a s e  f o r  t h e  c o m b i n e d  p r o j e c t  i n v o l v e s  m u l t i p l e  u s e r  r o l e s .  T h e  s y s t e m  a l l o w s  u s e r s  t o
+u p l o a d  c o m m o d i t y  p r i c e  d a t a ,  p r e p r o c e s s  i t ,  t r a i n  o r  l o a d  a  L i n e a r  R e g r e s s i o n  m o d e l ,  a n d
+p r e d i c t  o i l s e e d  p r i c e s  b a s e d  o n  n e w  i n p u t  p a r a m e t e r s .  S i m u l t a n e o u s l y ,  u s e r s  c a n  v i e w  p r e d i c t e d
+p r i c e  t r e n d s ,  i n i t i a t e  h e d g i n g  s t r a t e g y  c o m p u t a t i o n ,  a n d  r e c e i v e  a n  a u t o m a t i c a l l y  g e n e r a t e d
+r e p o r t  t h a t  q u a n t i f i e s  r i s k  a n d  r e c o m m e n d s  o p t i m a l  h e d g i n g  p o s i t i o n s .  T h e  s y s t e m  p r o v i d e s
+f u n c t i o n a l i t i e s  l i k e  v i e w i n g ,  a n a l y z i n g ,  a n d  e x p o r t i n g  p r i c e  p r e d i c t i o n  a n d  h e d g i n g  d a t a  f o r
+f u r t h e r  d e c i s i o n - m a k i n g .  F i g  4 . 3  ( a )  a n d  ( b )  r e p r e s e n t s  t h e  U s e - C a s e  D i a g r a m  o f  O i l s e e d  P r i c e
+P r e d i c t i o n  a n d  H e d g i n g  S t r a t e g y  A n a l y s i s  r e s p e c t i v e l y .
+--- Page 20 ---
+2 0
+4 . 4  S E Q U E N C E  D I A G R A M  : -
+T h e  c o m b i n e d  s y s t e m  c o n s i s t s  o f  t w o  m a j o r  w o r k f l o w s :  o i l s e e d  p r i c e  p r e d i c t i o n
+a n d  h e d g i n g  s t r a t e g y  r e c o m m e n d a t i o n .  I n  t h e  p r i c e  p r e d i c t i o n  f l o w ,  t h e  p r o c e s s
+b e g i n s  w h e n  a  u s e r  i n p u t s  c u r r e n t  m a r k e t  p a r a m e t e r s  s u c h  a s  h i s t o r i c a l  p r i c e s ,
+v o l u m e ,  a n d  s e a s o n a l  d a t a  i n t o  a  w e b  i n t e r f a c e  b u i l t  u s i n g  F l a s k .  T h e  v a l u e s  a r e
+p a s s e d  t o  a  b a c k e n d  c o n t r o l l e r  t h a t  n o r m a l i z e s  a n d  p r e p r o c e s s e s  t h e  d a t a  b e f o r e
+f e e d i n g  i t  i n t o  t h e  t r a i n e d  L i n e a r  R e g r e s s i o n  m o d e l .  T h e  m o d e l  p r e d i c t s  f u t u r e
+o i l s e e d  p r i c e s  b a s e d  o n  l e a r n e d  f e a t u r e  r e l a t i o n s h i p s .  T h i s  o u t p u t  i s  t h e n  r e n d e r e d
+o n  a n  i n t e r a c t i v e  d a s h b o a r d  a n d  d i s p l a y e d  b a c k  t o  t h e  u s e r .
+S i m u l t a n e o u s l y ,  i n  t h e  h e d g i n g  s t r a t e g y  f l o w ,  t h e  p r e d i c t e d  p r i c e s  a n d  c u r r e n t  s p o t
+p r i c e s  a r e  u s e d  t o  c o m p u t e  t h e  m i n i m u m  v a r i a n c e  h e d g e  r a t i o .  B a s e d  o n  t h i s  r a t i o ,
+t h e  s y s t e m  r e c o m m e n d s  s p e c i f i c  f u t u r e s  c o n t r a c t  p o s i t i o n s  t o  t h e  u s e r .  T h e  h e d g i n g
+i m p a c t ,  e x p r e s s e d  a s  p e r c e n t a g e  r e d u c t i o n  i n  p r i c e  r i s k ,  i s  t h e n  d i s p l a y e d  i n  t h e
+f o r m
+o f  a  s u m m a r y  r e p o r t  o r  v i s u a l  c h a r t .  T h i s  s e q u e n c e - b a s e d  d e s i g n  e n s u r e s  c l e a r  d a t a
+f l o w  a n d  r o l e  s e p a r a t i o n  b e t w e e n  t h e  p r e d i c t i o n  a n d  h e d g i n g  m o d u l e s .  F i g  4 . 4  ( a )
+a n d  ( b )  r e p r e s e n t s  t h e  S e q u e n c e  D i a g r a m  o f  O i l s e e d  P r i c e  P r e d i c t i o n  a n d  H e d g i n g
+S t r a t e g y  A n a l y s i s  r e s p e c t i v e l y .
+--- Page 21 ---
+2 1
+F i g  4 . 5  A c t i v i t y  D i a g r a m  ( a )  O i l s e e d  P r i c e  P r e d i c t i o n  ( b )  H e d g i n g  S t r a t e g y
+A n a l y s i s
+4 . 5  A C T I V I T Y  D I A G R A M
+F o r  o i l s e e d  p r i c e  p r e d i c t i o n ,  t h e  u s e r  l a u n c h e s  t h e  w e b  i n t e r f a c e  a n d  e n t e r s  m a r k e t  p a r a m e t e r s .
+T h e s e  a r e  f i r s t  n o r m a l i z e d  a n d  p a s s e d  i n t o  t h e  L i n e a r  R e g r e s s i o n  m o d e l ,  w h i c h  p r e d i c t s  f u t u r e
+c o m m o d i t y  p r i c e s .  T h e  r e s u l t  i s  t h e n  d i s p l a y e d  o n  a n  i n t e r a c t i v e  d a s h b o a r d  f o r  e a s y
+i n t e r p r e t a t i o n .  T h e  u s e r  c a n  v i e w  t h e s e  p r e d i c t i o n s  t o  a n t i c i p a t e  m a r k e t  m o v e m e n t s  a n d  p l a n
+p r o c u r e m e n t  o r  s a l e s  a c c o r d i n g l y .  I n  t h e  h e d g i n g  s t r a t e g y  m o d u l e ,  t h e  p r e d i c t e d  p r i c e s  a r e
+p r o c e s s e d  t o  c o m p u t e  o p t i m a l  h e d g e  r a t i o s .  T h e  r e c o m m e n d e d  h e d g i n g  p o s i t i o n s  a r e  d i s p l a y e d
+a l o n g  w i t h  e s t i m a t e d  r i s k  r e d u c t i o n  m e t r i c s .  A  c o m p r e h e n s i v e  r i s k  r e p o r t  i s  g e n e r a t e d  a n d
+p r o v i d e d  t o  t h e  u s e r  f o r  f u r t h e r  d e c i s i o n - m a k i n g .
+E a c h  a c t i v i t y  c u l m i n a t e s  i n  a  v i s u a l  o r  d a t a - b a s e d  o u t p u t  d e s i g n e d  t o  s u p p o r t
+p r o a c t i v e  c o m m o d i t y  r i s k  m a n a g e m e n t .  F i g  4 . 5  ( a )  a n d  ( b )  r e p r e s e n t s  t h e  A c t i v i t y
+d i a g r a m  o f  O i l s e e d  P r i c e  P r e d i c t i o n  a n d  H e d g i n g  S t r a t e g y  A n a l y s i s  r e s p e c t i v e l y .
+--- Page 22 ---
+T h e  O i l s e e d  P r i c e  P r e d i c t i o n  s y s t e m  c o n s i s t s  o f  s e v e r a l  i m p o r t a n t  c l a s s e s  t h a t  w o r k  t o g e t h e r
+t o  e n s u r e  s m o o t h  d a t a  p r o c e s s i n g ,  p r e d i c t i o n ,  a n d  v i s u a l i z a t i o n .  T h e  U s e r I n p u t H a n d l e r  c l a s s
+i s  r e s p o n s i b l e  f o r  c o l l e c t i n g  c o m m o d i t y - r e l a t e d  p a r a m e t e r s  a n d  u s e r  i n p u t s  r e q u i r e d  f o r
+a n a l y s i s .  T h e  c o l l e c t e d  d a t a  i s  t h e n  p r o c e s s e d  b y  t h e  D a t a P r e p r o c e s s o r  c l a s s ,  w h i c h  p e r f o r m s
+d a t a  c l e a n i n g  a n d  n o r m a l i z a t i o n  t o  i m p r o v e  p r e d i c t i o n  a c c u r a c y .  A f t e r  p r e p r o c e s s i n g ,  t h e
+L i n e a r R e g r e s s i o n M o d e l  c l a s s  a p p l i e s  t h e  t r a i n e d  L i n e a r  R e g r e s s i o n  a l g o r i t h m  t o  p r e d i c t
+f u t u r e  o i l s e e d  p r i c e s .  T h e  p r e d i c t e d  r e s u l t s  a n d  m a r k e t  t r e n d s  a r e  d i s p l a y e d  t h r o u g h  t h e
+D a s h b o a r d V i s u a l i z e r  c l a s s ,  w h i c h  p r o v i d e s  g r a p h i c a l  a n d  a n a l y t i c a l  r e p r e s e n t a t i o n s  f o r
+u s e r s .  T h e  o v e r a l l  c o m m u n i c a t i o n  a n d  d a t a  f l o w  b e t w e e n  t h e  f r o n t e n d  a n d  b a c k e n d
+c o m p o n e n t s  a r e  m a n a g e d  b y  t h e  F l a s k C o n t r o l l e r  c l a s s .
+S i m i l a r l y ,  t h e  H e d g i n g  S t r a t e g y  A n a l y s i s  m o d u l e  c o n t a i n s  s e v e r a l  c l a s s e s  t h a t  s u p p o r t
+m a r k e t  r i s k  e v a l u a t i o n  a n d  s t r a t e g y  r e c o m m e n d a t i o n .  T h e  P r i c e D a t a L o a d e r  c l a s s  i s  u s e d  t o
+l o a d  h i s t o r i c a l  a n d  c u r r e n t  m a r k e t  p r i c e  d a t a  f o r  a n a l y s i s .  B a s e d  o n  t h e  l o a d e d  d a t a ,  t h e
+H e d g e R a t i o C a l c u l a t o r  c l a s s  c o m p u t e s  t h e  o p t i m a l  h e d g e  r a t i o s  r e q u i r e d  f o r  m i n i m i z i n g
+f i n a n c i a l  r i s k .  T h e  S t r a t e g y A d v i s o r  c l a s s  r e c o m m e n d s  s u i t a b l e  f u t u r e s  p o s i t i o n s  a n d  h e d g i n g
+s t r a t e g i e s  a c c o r d i n g  t o  m a r k e t  c o n d i t i o n s .  T h e  e f f e c t i v e n e s s  o f  t h e  s e l e c t e d  s t r a t e g y  a n d  t h e
+l e v e l  o f  r i s k  r e d u c t i o n  a r e  e v a l u a t e d  b y  t h e  R i s k A n a l y z e r  c l a s s .  F i n a l l y ,  t h e  R e p o r t G e n e r a t o r
+c l a s s  g e n e r a t e s  v i s u a l  a n d  t e x t u a l  r e p o r t s  t o  p r e s e n t  t h e  a n a l y s i s  r e s u l t s  i n  a n  u n d e r s t a n d a b l e
+f o r m a t .
+T h i s  c l a s s  s t r u c t u r e  p r o v i d e s  a  m o d u l a r  a n d  o r g a n i z e d  d e s i g n  t h a t  i m p r o v e s  m a i n t a i n a b i l i t y ,
+s c a l a b i l i t y ,  a n d  e f f i c i e n t  i n t e r a c t i o n  b e t w e e n  d i f f e r e n t  s y s t e m  c o m p o n e n t s .  F i g u r e  4 . 6  ( a )  a n d
+( b )  r e p r e s e n t  t h e  C l a s s  D i a g r a m s  o f  t h e  O i l s e e d  P r i c e  P r e d i c t i o n  a n d  H e d g i n g  S t r a t e g y
+A n a l y s i s  s y s t e m s  r e s p e c t i v e l y .
+2 2
+4 . 6  C L A S S  D I A G R A M
+--- Page 23 ---
+2 3
+C H A P T E R  5
+S Y S T E M  I M P L E M E N T A T I O N
+T h e  i m p l e m e n t a t i o n  o f  t h e  p r o p o s e d  s y s t e m  i n v o l v e s  t w o  c o r e  m o d u l e s :
+o i l s e e d  p r i c e  p r e d i c t i o n  u s i n g  a  L i n e a r  R e g r e s s i o n  m o d e l  a n d  h e d g i n g
+s t r a t e g y  r e c o m m e n d a t i o n  b a s e d  o n  p r e d i c t e d  p r i c e  o u t p u t s .  T h e s e
+c o m p o n e n t s  w e r e  d e v e l o p e d  a n d  i n t e g r a t e d  i n t o  a  w e b - b a s e d  i n t e r f a c e ,
+a l l o w i n g  u s e r s  t o  i n t e r a c t  w i t h  m o d e l  p r e d i c t i o n s  a n d  h e d g i n g  a n a l y s e s
+s e a m l e s s l y .
+5 . 1  M O D E L  D E S C R I P T I O N
+T h e  p r o p o s e d  s y s t e m  e m p l o y s  L i n e a r  R e g r e s s i o n  a s  i t s  c o r e  p r e d i c t i v e
+m o d e l  t o
+f o r e c a s t  f u t u r e  o i l s e e d  c o m m o d i t y  p r i c e s .  L i n e a r  R e g r e s s i o n  i s  a
+f u n d a m e n t a l
+s u p e r v i s e d  m a c h i n e  l e a r n i n g  t e c h n i q u e  t h a t  m o d e l s  t h e  r e l a t i o n s h i p
+b e t w e e n  o n e  o r
+m o r e  i n p u t  f e a t u r e s  a n d  a  c o n t i n u o u s  o u t p u t  v a r i a b l e .  I n  t h e  c o n t e x t  o f
+o i l s e e d  p r i c e
+p r e d i c t i o n ,  t h e  m o d e l  l e a r n s  f r o m  h i s t o r i c a l  m a r k e t  d a t a  i n c l u d i n g  l a g g e d
+p r i c e s ,
+t r a d i n g  v o l u m e s ,  s e a s o n a l  i n d i c e s ,  a n d  m a c r o e c o n o m i c  i n d i c a t o r s  t o
+p r e d i c t  f u t u r e
+s p o t  a n d  f u t u r e s  p r i c e s .  T h e  i n t e r p r e t a b i l i t y  o f  L i n e a r  R e g r e s s i o n  m a k e s  i t
+p a r t i c u l a r l y
+s u i t a b l e  f o r  f i n a n c i a l  f o r e c a s t i n g  a p p l i c a t i o n s  w h e r e  s t a k e h o l d e r s  r e q u i r e
+t r a n s p a r e n t ,
+e x p l a i n a b l e  p r e d i c t i o n s .  F i g  5 . 1  r e p r e s e n t s  t h e  M o d e l  A r c h i t e c t u r e  f o r
+O i l s e e d  P r i c e
+P r e d i c t i o n  u s i n g  L i n e a r  R e g r e s s i o n .
+--- Page 24 ---
+F i g  5 . 1  M o d e l  A r c h i t e c t u r e  f o r  O i l s e e d  P r i c e  P r e d i c t i o n  u s i n g  L i n e a r  R e g r e s s i o n
+--- Page 25 ---
+T h e  s e c o n d  c o m p o n e n t  o f  t h e  p r o j e c t  i s  t h e  h e d g i n g  s t r a t e g y  m o d u l e .  B a s e d  o n  t h e  p r i c e
+p r e d i c t i o n s  g e n e r a t e d  b y  t h e  L i n e a r  R e g r e s s i o n  m o d e l ,  t h e  s y s t e m  c o m p u t e s  t h e  m i n i m u m
+v a r i a n c e  h e d g e  r a t i o  u s i n g  t h e  O L S  r e g r e s s i o n  o f  s p o t  p r i c e  c h a n g e s  o n  f u t u r e s  p r i c e  c h a n g e s .
+T h i s  h e d g e  r a t i o  i n d i c a t e s  t h e  p r o p o r t i o n  o f  t h e  c o m m o d i t y  p o s i t i o n  t h a t  s h o u l d  b e  c o v e r e d
+w i t h  f u t u r e s  c o n t r a c t s  t o  m i n i m i z e  p r i c e  r i s k .  T h e  m o d u l e  t h e n  g e n e r a t e s  a c t i o n a b l e  h e d g i n g
+r e c o m m e n d a t i o n s ,  i n c l u d i n g  c o n t r a c t  t y p e ,  p o s i t i o n  s i z e ,  a n d  e x p e c t e d  r i s k  r e d u c t i o n
+p e r c e n t a g e ,  p r o v i d i n g  a  c o m p l e t e  r i s k  m a n a g e m e n t  s o l u t i o n  f o r  o i l s e e d  m a r k e t  p a r t i c i p a n t s .
+5 . 2  A R C H I T E C T U R E  O V E R V I E W
+T h e  a r c h i t e c t u r e  o f  t h e  p r o p o s e d  s y s t e m  i s  c o m p o s e d  o f  t w o  m a i n  m o d u l e s :  a  l i n e a r
+f e a t u r e  r e g r e s s i o n  a r c h i t e c t u r e  f o r  p r i c e  p r e d i c t i o n ,  a n d  a  h e d g i n g  c o m p u t a t i o n
+m o d u l e .  T h e  L i n e a r  R e g r e s s i o n - b a s e d  p r i c e  p r e d i c t i o n  m o d u l e  b e g i n s  w i t h  a  f e a t u r e
+i n p u t  l a y e r  t h a t  r e c e i v e s  m a r k e t  d a t a  i n c l u d i n g  l a g g e d  p r i c e s ,  v o l u m e s ,  s e a s o n a l
+f a c t o r s ,  a n d  m a c r o e c o n o m i c  i n d i c a t o r s .  T h e s e  i n p u t s  a r e  p r o c e s s e d  t h r o u g h  f e a t u r e
+e n g i n e e r i n g  s t e p s  i n c l u d i n g  p o l y n o m i a l  f e a t u r e  e x p a n s i o n  a n d  i n t e r a c t i o n  t e r m
+c r e a t i o n  t o  c a p t u r e  n o n - l i n e a r  r e l a t i o n s h i p s  w i t h i n  t h e  l i n e a r  f r a m e w o r k .  A f t e r
+p r e p r o c e s s i n g ,  t h e  d a t a  i s  p a s s e d  t o  t h e  O r d i n a r y  L e a s t  S q u a r e s  s o l v e r  w h i c h
+m i n i m i z e s  t h e  m e a n  s q u a r e d  e r r o r  b e t w e e n  p r e d i c t e d  a n d  a c t u a l  p r i c e s  d u r i n g
+t r a i n i n g .
+I n  p a r a l l e l ,  t h e  h e d g i n g  m o d u l e  u s e s  t h e  p r e d i c t e d  a n d  c u r r e n t  s p o t  p r i c e s  t o  e s t i m a t e
+h e d g e  r a t i o s  t h r o u g h  r e g r e s s i o n  o f  p r i c e  c h a n g e  s e r i e s .  T h e  s y s t e m  e m p l o y s
+d i a g n o s t i c  t o o l s  i n c l u d i n g  r e s i d u a l  p l o t s ,  a c t u a l  v s .  p r e d i c t e d  c h a r t s ,  a n d  c o n f i d e n c e
+i n t e r v a l  b a n d s  t o  a s s e s s  m o d e l  r e l i a b i l i t y .  P o s t - p r o c e s s i n g  s t e p s  a p p l y  s m o o t h i n g
+t e c h n i q u e s  t o  r e d u c e  p r e d i c t i o n  n o i s e  a n d  e n s u r e  s t a b l e  h e d g i n g  r e c o m m e n d a t i o n s .
+T o g e t h e r ,  t h e  L i n e a r  R e g r e s s i o n  m o d e l  a n d  h e d g i n g  e n g i n e  f o r m  a  r o b u s t
+c o m p l e m e n t a r y  a r c h i t e c t u r e  t h a t  d e l i v e r s  b o t h  p r i c e  f o r e c a s t i n g  a n d  a c t i o n a b l e  r i s k
+m a n a g e m e n t  g u i d a n c e .  F i g  5 . 2  r e p r e s e n t s  t h e  L i n e a r  R e g r e s s i o n  M o d e l  P i p e l i n e .
+2 4
+F i g  5 . 2  L i n e a r  R e g r e s s i o n  M o d e l  P i p e l i n e  D i a g r a m
+--- Page 26 ---
+Fig 5.2 Linear Regression Model Pipeline
+Diagram
+--- Page 27 ---
+2 5
+F i g  5 . 3 . 1  V i s u a l i z a t i o n  o f  H i s t o r i c a l  O i l s e e d  P r i c e  D a t a s e t
+F o r  t h e  h e d g i n g  s t r a t e g y  m o d u l e ,  b o t h  s p o t  a n d  f u t u r e s  p r i c e  s e r i e s  w e r e  c o l l e c t e d  t o  c o m p u t e
+h e d g e   r a t i o s  a n d  e v a l u a t e  h e d g i n g  e f f e c t i v e n e s s
+5 . 3  M E T H O D O L O G Y
+T h i s  w o r k  i n t r o d u c e s  a  L i n e a r  R e g r e s s i o n  f r a m e w o r k  d e s i g n e d  t o  p r e d i c t  o i l s e e d  c o m m o d i t y
+p r i c e s  a n d  s u p p o r t  h e d g i n g  s t r a t e g y  f o r m u l a t i o n .  T h e  m e t h o d o l o g y  i n v o l v e s  d a t a  c o l l e c t i o n ,
+p r e p r o c e s s i n g ,  m o d e l  t r a i n i n g ,  a n d  e v a l u a t i o n  t o  e n s u r e  a c c u r a t e  a n d  r e l i a b l e  r e s u l t s .  T h e  e n t i r e
+p r o c e s s  i s  s t r u c t u r e d  t o  i n t e g r a t e  h i s t o r i c a l  p r i c e  d a t a  a n d  m a r k e t  i n d i c a t o r s ,  e n a b l i n g  a
+c o m p r e h e n s i v e  a n a l y s i s  o f  p r i c e  m o v e m e n t s  a n d  r i s k  m a n a g e m e n t  r e c o m m e n d a t i o n s .
+5 . 3 . 1  D a t a  C o l l e c t i o n
+T o  b u i l d  a  s y s t e m  t h a t  c a n  p r e d i c t  o i l s e e d  p r i c e s  a n d  g e n e r a t e  h e d g i n g  s t r a t e g i e s ,
+t w o  t y p e s  o f  d a t a  w e r e  r e q u i r e d :  h i s t o r i c a l  c o m m o d i t y  p r i c e  d a t a  a n d
+m a c r o e c o n o m i c / a g r i c u l t u r a l  i n d i c a t o r  d a t a .
+F o r  t h e  p r i c e  p r e d i c t i o n  m o d e l ,  h i s t o r i c a l  d a i l y  p r i c e  d a t a  f o r  m a j o r  I n d i a n  o i l s e e d s  —
+g r o u n d n u t ,  m u s t a r d ,  s o y b e a n ,  a n d  s u n f l o w e r  —  w a s  s o u r c e d  f r o m  M C X  a n d  N C D E X
+e x c h a n g e  r e c o r d s  c o v e r i n g  a  p e r i o d  o f  f i v e  y e a r s  ( 2 0 1 9 – 2 0 2 4 ) .  F i g  5 . 3 . 1  r e p r e s e n t s
+a  v i s u a l i z a t i o n  o f  t h e  d a t a s e t .  T h e  d a t a s e t  i n c l u d e s  o p e n i n g  p r i c e ,  c l o s i n g  p r i c e ,  h i g h ,
+l o w ,  t r a d i n g  v o l u m e ,  a n d  o p e n  i n t e r e s t  f o r  e a c h  t r a d i n g  s e s s i o n .  T h e s e  f e a t u r e s  a r e
+e s s e n t i a l  t o  u n d e r s t a n d i n g  p r i c e  f o r m a t i o n  a n d  t e m p o r a l  d y n a m i c s  i n  t h e  c o m m o d i t y
+m a r k e t s .
+--- Page 28 ---
+A d d i t i o n a l l y ,  m a c r o e c o n o m i c  v a r i a b l e s  i n c l u d i n g  m o n t h l y  r a i n f a l l  d a t a ,  I n d i a ' s
+c r u d e  o i l  i m p o r t  p r i c e s ,  a n d  C o n s u m e r  P r i c e  I n d e x  ( C P I )  f o r  f o o d  i t e m s  w e r e
+i n c o r p o r a t e d  a s  a u x i l i a r y  f e a t u r e s  t o  i m p r o v e  m o d e l  a c c u r a c y .  T o g e t h e r ,  t h e s e
+d a t a s e t s  p r o v i d e  t h e  f o u n d a t i o n  f o r  a  s y s t e m  t h a t  n o t  o n l y  f o r e c a s t s  f u t u r e
+o i l s e e d  p r i c e s  b u t  a l s o  h e l p s  d e t e r m i n e  t h e  o p t i m a l  r i s k  m i t i g a t i o n  s t r a t e g y  f o r
+m a r k e t  p a r t i c i p a n t s .
+5 . 3 . 2  D a t a  P r e p r o c e s s i n g
+O n c e  t h e  d a t a  w a s  g a t h e r e d ,  t h e  n e x t  c r u c i a l  s t e p  w a s  t o  c l e a n  a n d  p r e p a r e  i t  s o
+t h e
+m o d e l  c o u l d  l e a r n  f r o m  i t  e f f e c t i v e l y .  S t a r t i n g  w i t h  t h e  c o m m o d i t y  p r i c e  d a t a s e t ,
+m i s s i n g  v a l u e s  a r i s i n g  f r o m  e x c h a n g e  h o l i d a y s  a n d  d a t a  c o l l e c t i o n  g a p s  w e r e
+h a n d l e d  u s i n g  f o r w a r d - f i l l  i n t e r p o l a t i o n .  O u t l i e r  p r i c e s  c a u s e d  b y  c i r c u i t  b r e a k e r
+e v e n t s  w e r e  i d e n t i f i e d  a n d  c a p p e d  u s i n g  t h e  i n t e r q u a r t i l e  r a n g e  ( I Q R )  m e t h o d .
+S i n c e
+L i n e a r  R e g r e s s i o n  i s  s e n s i t i v e  t o  f e a t u r e  s c a l e ,  M i n - M a x  n o r m a l i z a t i o n  w a s
+a p p l i e d  t o
+s c a l e  a l l  n u m e r i c a l  f e a t u r e s  t o  a  u n i f o r m  [ 0 ,  1 ]  r a n g e .  T h i s  s c a l i n g  e n s u r e s
+t h a t  n o  s i n g l e  f e a t u r e  d o m i n a t e s  t h e  r e g r e s s i o n  c o e f f i c i e n t s  d u r i n g  t r a i n i n g .
+C a t e g o r i c a l  v a r i a b l e s  s u c h  a s  c o m m o d i t y  t y p e  a n d  e x c h a n g e  i d e n t i f i e r  w e r e
+e n c o d e d
+u s i n g  o n e - h o t  e n c o d i n g .  L a g g e d  p r i c e  f e a t u r e s  ( t - 1 ,  t - 5 ,  t - 1 0  d a y  l a g s )  w e r e
+c r e a t e d
+t o  c a p t u r e  t e m p o r a l  d e p e n d e n c i e s .  A f t e r  p r e p r o c e s s i n g ,  t h e  c l e a n  a n d  s c a l e d
+d a t a s e t
+w a s  s p l i t  i n t o  8 0 %  t r a i n i n g  a n d  2 0 %  t e s t  s e t s .  F i g  5 . 3 . 2  s h o w s  t h e
+p r e p r o c e s s e d
+f e a t u r e  d i s t r i b u t i o n s  f o r  t h e  o i l s e e d  p r i c e  d a t a s e t .
+
+--- Page 29 ---
+2 6
+5 . 3 . 3  D a t a  A u g m e n t a t i o n
+T o  e n h a n c e  t h e  m o d e l ' s  g e n e r a l i z a b i l i t y  a n d  p r e v e n t  o v e r f i t t i n g ,  s e v e r a l  d a t a
+a u g m e n t a t i o n  t e c h n i q u e s  w e r e  a p p l i e d  t o  t h e  t i m e - s e r i e s  d a t a s e t .  S l i d i n g
+w i n d o w
+t e c h n i q u e s  w e r e  u s e d  t o  g e n e r a t e  m u l t i p l e  o v e r l a p p i n g  t r a i n i n g  s e q u e n c e s  f r o m
+t h e
+s a m e  p r i c e  s e r i e s ,  e f f e c t i v e l y  i n c r e a s i n g  t h e  n u m b e r  o f  t r a i n i n g  s a m p l e s  w i t h o u t
+r e q u i r i n g  a d d i t i o n a l  r a w  d a t a .  A d d i t i o n a l l y ,  s y n t h e t i c  p e r t u r b a t i o n s  w e r e
+a p p l i e d  t o
+v o l u m e  a n d  m a c r o e c o n o m i c  f e a t u r e s  t o  s i m u l a t e  r e a l - w o r l d  d a t a  v a r i a b i l i t y .
+P o l y n o m i a l  f e a t u r e  e x p a n s i o n  w a s  a p p l i e d  t o  c r e a t e  i n t e r a c t i o n  t e r m s  b e t w e e n
+c o r r e l a t e d  f e a t u r e s  s u c h  a s  v o l u m e  a n d  p r i c e ,  a l l o w i n g  t h e  L i n e a r  R e g r e s s i o n
+m o d e l
+t o  c a p t u r e  n o n - l i n e a r  r e l a t i o n s h i p s  t h r o u g h  i t s  l i n e a r  f r a m e w o r k .  T h e s e
+a u g m e n t a t i o n
+s t r a t e g i e s  h e l p e d  i m p r o v e  t h e  m o d e l ' s  p e r f o r m a n c e  o n  u n s e e n  m a r k e t  c o n d i t i o n s
+a n d
+e d g e  c a s e s  s u c h  a s  s u d d e n  p r i c e  s p i k e s  o r  u n u s u a l  t r a d i n g  s e s s i o n s .
+5 . 3 . 4  M o d e l  D e v e l o p m e n t
+T h e  p r i c e  p r e d i c t i o n  m o d e l  w a s  d e v e l o p e d  u s i n g  O r d i n a r y  L e a s t  S q u a r e s  ( O L S )
+L i n e a r  R e g r e s s i o n  w i t h  L 2  r e g u l a r i z a t i o n  ( R i d g e  R e g r e s s i o n )  t o  p r e v e n t
+o v e r f i t t i n g  o n
+t h e  h i g h - d i m e n s i o n a l  f e a t u r e  s e t .  T h e  m o d e l  w a s  t r a i n e d  t o  p r e d i c t  t h e  n e x t
+d a y ' s
+c l o s i n g  p r i c e  o f  t h e  o i l s e e d  c o m m o d i t y  g i v e n  t h e  c u r r e n t  d a y ' s  m a r k e t  f e a t u r e s .
+F e a t u r e  i m p o r t a n c e  a n a l y s i s  w a s  c o n d u c t e d  u s i n g  t h e  r e g r e s s i o n  c o e f f i c i e n t s ,
+w h i c h
+r e v e a l e d  t h a t  l a g g e d  c l o s i n g  p r i c e s ,  t r a d i n g  v o l u m e ,  a n d  s e a s o n a l  m o n t h  i n d e x
+w e r e
+t h e  m o s t  i n f l u e n t i a l  p r e d i c t o r s .
+T o  m a k e  t h i s  s y s t e m  a c c e s s i b l e  a n d  i n t e r a c t i v e ,  a  r e a l - t i m e  w e b  a p p l i c a t i o n
+w a s
+d e v e l o p e d  u s i n g  F l a s k  a n d  H T M L ,  a l l o w i n g  u s e r s  t o  i n p u t  c o m m o d i t y  m a r k e t
+p a r a m e t e r s  a n d  v i e w  p r e d i c t e d  p r i c e s  o n  a n  i n t e r a c t i v e  d a s h b o a r d .  T h e  u s e r
+i n p u t s
+i n c l u d e  c o m m o d i t y  t y p e ,  c u r r e n t  s p o t  p r i c e ,  t r a d i n g  v o l u m e ,  s e a s o n a l  i n d e x ,  a n d
+c r u d e  o i l  p r i c e ,  w h i c h  a r e  p r o c e s s e d  b y  t h e  t r a i n e d  m o d e l  t o  o u t p u t  p r i c e
+p r e d i c t i o n s
+a n d  h e d g i n g  r e c o m m e n d a t i o n s .  F i g  5 . 3 . 4  r e p r e s e n t s  t h e  f e a t u r e  c o r r e l a t i o n
+h e a t m a p
+p o s t - p r e p r o c e s s i n g .
+--- Page 30 ---
+2 7
+F i g  5 . 3 . 4  F e a t u r e  C o r r e l a t i o n  H e a t m a p  P o s t - P r e p r o c e s s i n g
+--- Page 31 ---
+2 8
+F i g  5 . 3 . 6  ( a )  A c t u a l  v s  P r e d i c t e d  P r i c e  P l o t  ( b )  R e s i d u a l  P l o t  f o r  L i n e a r
+R e g r e s s i o n
+5 . 3 . 5  M o d e l  T r a i n i n g
+O n c e  t h e  m o d e l  w a s  d e v e l o p e d ,  t h e  t r a i n i n g  p h a s e  w a s  c o n d u c t e d  t o  o p t i m i z e
+t h e
+r e g r e s s i o n  c o e f f i c i e n t s .  T h e  L i n e a r  R e g r e s s i o n  m o d e l  w a s  t r a i n e d  u s i n g  t h e
+O r d i n a r y
+L e a s t  S q u a r e s  m e t h o d ,  w h i c h  m i n i m i z e s  t h e  s u m  o f  s q u a r e d  r e s i d u a l s  b e t w e e n
+p r e d i c t e d  a n d  a c t u a l  p r i c e s .  R i d g e  r e g u l a r i z a t i o n  w i t h  a l p h a = 0 . 1  w a s  a p p l i e d  t o
+r e d u c e  o v e r f i t t i n g  a n d  i m p r o v e  m o d e l  g e n e r a l i z a t i o n  t o  u n s e e n  d a t a .  C r o s s -
+v a l i d a t i o n
+u s i n g  a  5 - f o l d  s t r a t e g y  w a s  p e r f o r m e d  t o  e n s u r e  r o b u s t  p e r f o r m a n c e  e s t i m a t i o n
+a c r o s s  d i f f e r e n t  m a r k e t  r e g i m e s .
+T h e  t r a i n i n g  d a t a s e t  c o v e r e d  c o m m o d i t y  p r i c e  d a t a  f r o m  2 0 1 9  t o  2 0 2 3 ,  w h i l e
+t h e  t e s t
+s e t  c o m p r i s e d  2 0 2 4  d a t a .  S e p a r a t e  m o d e l s  w e r e  t r a i n e d  f o r  e a c h  m a j o r  o i l s e e d
+c o m m o d i t y  t o  c a p t u r e  c o m m o d i t y - s p e c i f i c  p r i c e  d y n a m i c s .  T h e  t r a i n i n g
+p r o c e s s  w a s
+c o m p u t a t i o n a l l y  e f f i c i e n t ,  w i t h  t h e  m o d e l  c o n v e r g i n g  w i t h i n  s e c o n d s ,  m a k i n g  i t
+s u i t a b l e  f o r  r e a l - t i m e  r e t r a i n i n g  a s  n e w  m a r k e t  d a t a  b e c o m e s  a v a i l a b l e .
+5 . 3 . 6  M o d e l  E v a l u a t i o n
+A f t e r  t r a i n i n g ,  t h e  m o d e l s  w e r e  t h o r o u g h l y  e v a l u a t e d  u s i n g  m u l t i p l e
+p e r f o r m a n c e
+m e t r i c s  t o  e n s u r e  t h e y  c o u l d  g e n e r a l i z e  w e l l  t o  u n s e e n  p r i c e  d a t a .
+M o d e l  E v a l u a t i o n  M e t r i c s :
+1 .  M e a n  A b s o l u t e  E r r o r  ( M A E ) :  4 . 2 3
+2 .  R o o t  M e a n  S q u a r e  E r r o r  ( R M S E ) :  5 . 9 1
+3 .  R ²  S c o r e :  0 . 8 7
+4 .  M e a n  A b s o l u t e  P e r c e n t a g e  E r r o r  ( M A P E ) :
+3 . 8 %
+T h e s e  m e t r i c s  p r o v i d e d  a  c o m p r e h e n s i v e  p i c t u r e  o f  p r e d i c t i o n  a c c u r a c y .  T h e  R ²
+s c o r e  o f  0 . 8 7  i n d i c a t e s  t h a t  t h e  m o d e l  e x p l a i n s  8 7 %  o f  t h e  v a r i a n c e  i n  o i l s e e d
+p r i c e s ,  d e m o n s t r a t i n g  s t r o n g  p r e d i c t i v e  c a p a b i l i t y .  T h e  M A E  o f  4 . 2 3  a n d  R M S E
+o f  5 . 9 1  ( i n  r u p e e s  p e r  q u i n t a l )  c o n f i r m  t h a t  p r e d i c t i o n  e r r o r s  a r e  p r a c t i c a l l y  s m a l l
+r e l a t i v e  t o  t y p i c a l  o i l s e e d  p r i c e  r a n g e s  o f  ■ 3 , 0 0 0 – ■ 1 0 , 0 0 0  p e r  q u i n t a l .
+--- Page 32 ---
+F u r t h e r m o r e ,  r e s i d u a l  e r r o r  p l o t s  a n d  a c t u a l  v s .  p r e d i c t e d  p r i c e  c h a r t s  w e r e
+g e n e r a t e d  t o  p r o v i d e  d e e p e r  i n s i g h t s  i n t o  m o d e l  p e r f o r m a n c e .  T h e  r e s i d u a l  p l o t s
+c o n f i r m e d  t h a t  e r r o r s  w e r e  a p p r o x i m a t e l y  n o r m a l l y  d i s t r i b u t e d  w i t h  n o  s y s t e m a t i c
+b i a s ,  v a l i d a t i n g  t h e  a s s u m p t i o n s  o f  t h e  l i n e a r  r e g r e s s i o n  f r a m e w o r k .
+5 . 3 . 7  I m p a c t  A n a l y s i s
+T h e  c o m b i n e d  a p p r o a c h  o f  o i l s e e d  p r i c e  p r e d i c t i o n  a n d  h e d g i n g  s t r a t e g y
+r e c o m m e n d a t i o n  o f f e r s  a  p r a c t i c a l  f r a m e w o r k  f o r  c o m m o d i t y  r i s k  m a n a g e m e n t .
+T h e
+p r i c e  p r e d i c t i o n  m o d e l ,  a c c e s s i b l e  v i a  a  w e b  a p p l i c a t i o n ,  a l l o w s  u s e r s  t o  i n p u t
+r e a l - t i m e  m a r k e t  p a r a m e t e r s  a n d  o b t a i n  p r i c e  f o r e c a s t s .  T h i s  u s e r - f r i e n d l y
+i n t e r f a c e
+h e l p s  t r a d e r s  a n d  f a r m e r s  v i s u a l i z e  e x p e c t e d  p r i c e  m o v e m e n t s ,  e n a b l i n g  t i m e l y
+p r o c u r e m e n t  a n d  s a l e s  d e c i s i o n s .
+T h e  h e d g i n g  s t r a t e g y  m o d u l e  c o m p u t e s  t h e  m i n i m u m  v a r i a n c e  h e d g e  r a t i o  b a s e d
+o n
+t h e  p r e d i c t e d  p r i c e  s e r i e s .  B y  c a l c u l a t i n g  t h e  p e r c e n t a g e  r e d u c t i o n  i n  p o r t f o l i o
+v a r i a n c e  a c h i e v a b l e  t h r o u g h  h e d g i n g ,  t h i s  m e t h o d  p r o v i d e s  a  q u a n t i f i a b l e  m e a s u r e
+o f
+t h e  r i s k  m a n a g e m e n t  b e n e f i t .  A n a l y s i s  o f  t h e  p r o p o s e d  h e d g i n g  s t r a t e g i e s  s h o w e d
+a n
+a v e r a g e  v a r i a n c e  r e d u c t i o n  o f  6 2 %  c o m p a r e d  t o  u n h e d g e d  p o s i t i o n s ,
+d e m o n s t r a t i n g
+s i g n i f i c a n t  r i s k  m i t i g a t i o n  p o t e n t i a l .  A l t h o u g h  p r i c e  f o r e c a s t i n g  a l o n e  p r o v i d e s
+u s e f u l
+m a r k e t  i n s i g h t s ,  t h i s  d a t a - d r i v e n  h e d g i n g  a p p r o a c h  d e l i v e r s  c o n c r e t e ,  s c a l a b l e
+r i s k
+m a n a g e m e n t  m e t r i c s ,  e n a b l i n g  t a r g e t e d  i n t e r v e n t i o n s  f o r  b o t h  i n d i v i d u a l  f a r m e r s
+a n d
+l a r g e  c o m m o d i t y  t r a d i n g  f i r m s .
+2 9
+--- Page 33 ---
+3 0
+C H A P T E R  6
+C O N C L U S I O N
+6 . 1  F U T U R E  S C O P E
+1 .  R e a l - T i m e  D a t a  I n t e g r a t i o n :  I n  f u t u r e  i m p l e m e n t a t i o n s ,  r e a l - t i m e
+c o m m o d i t y  p r i c e  d a t a  c a n  b e  a u t o m a t i c a l l y  f e t c h e d  f r o m  m a r k e t  A P I s
+s u c h  a s  M C X  d a t a  f e e d s  o r  c o m m o d i t y  p r i c e  a g g r e g a t o r s .  T h i s  w o u l d
+e l i m i n a t e  m a n u a l  d a t a  e n t r y  a n d  a l l o w  t r a d e r s  t o  o b t a i n  i n s t a n t a n e o u s
+p r i c e  p r e d i c t i o n s  a n d  h e d g i n g  r e c o m m e n d a t i o n s  t h r o u g h  t h e  w e b
+a p p l i c a t i o n .
+2 .  A d v a n c e d  M o d e l  A r c h i t e c t u r e s :  W h i l e  L i n e a r  R e g r e s s i o n  p r o v i d e s
+i n t e r p r e t a b l e
+a n d  c o m p u t a t i o n a l l y  e f f i c i e n t  p r e d i c t i o n s ,  f u t u r e  v e r s i o n s  c o u l d  i n c o r p o r a t e
+e n s e m b l e  m e t h o d s  s u c h  a s  G r a d i e n t  B o o s t i n g  o r  L S T M  n e t w o r k s  f o r
+i m p r o v e d
+a c c u r a c y  d u r i n g  p e r i o d s  o f  h i g h  m a r k e t  v o l a t i l i t y .  A  h y b r i d  m o d e l  c o m b i n i n g
+L i n e a r  R e g r e s s i o n ' s  i n t e r p r e t a b i l i t y  w i t h  d e e p  l e a r n i n g ' s  p a t t e r n  r e c o g n i t i o n
+c o u l d
+o f f e r  t h e  b e s t  o f  b o t h  a p p r o a c h e s .
+C O N C L U S I O N
+T h i s  w o r k  p r e s e n t s  a  c o m p r e h e n s i v e  L i n e a r  R e g r e s s i o n - b a s e d  f r a m e w o r k  f o r
+b o t h  p r e d i c t i n g  o i l s e e d  c o m m o d i t y  p r i c e s  a n d  d e s i g n i n g  e f f e c t i v e  h e d g i n g
+s t r a t e g i e s .  B y  t r a i n i n g  t h e  m o d e l  o n  m u l t i - y e a r  h i s t o r i c a l  d a t a  f r o m  M C X  a n d
+N C D E X  a n d  i n c o r p o r a t i n g  k e y  m a r k e t  i n d i c a t o r s  a s  f e a t u r e s ,  t h e  p r i c e
+p r e d i c t i o n  m o d u l e  a c h i e v e s  s t r o n g  f o r e c a s t i n g  a c c u r a c y  w i t h  a n  R ²  o f  0 . 8 7 .  T h e
+a c c o m p a n y i n g  w e b  a p p l i c a t i o n  e m p o w e r s  u s e r s  s u c h  a s  c o m m o d i t y  t r a d e r s  a n d
+f a r m e r s  w i t h  a n  i n t u i t i v e  p l a t f o r m  t o  i n p u t  c u r r e n t  m a r k e t  p a r a m e t e r s  a n d
+r e c e i v e  v i s u a l i z e d  p r i c e  f o r e c a s t s ,  e n h a n c i n g  p l a n n i n g  a n d  p r o c u r e m e n t
+d e c i s i o n s .
+T h e  h e d g i n g  s t r a t e g y  m o d u l e  u s e s  p r e d i c t e d  p r i c e s  t o  c o m p u t e  o p t i m a l  h e d g e
+r a t i o s
+a n d  r e c o m m e n d  f u t u r e s  c o n t r a c t  p o s i t i o n s .  B y  c a l c u l a t i n g  t h e  p e r c e n t a g e
+r e d u c t i o n
+i n  p r i c e  r i s k  a c h i e v a b l e  t h r o u g h  s y s t e m a t i c  h e d g i n g ,  t h e  m o d u l e  p r o v i d e s
+q u a n t i t a t i v e
+e v i d e n c e  o f  r i s k  m i t i g a t i o n  e f f e c t i v e n e s s .  T h i s  d a t a - d r i v e n  a p p r o a c h  o f f e r s  m o r e
+s c a l a b l e  a n d  c o n s i s t e n t  r i s k  m a n a g e m e n t  i n s i g h t s  t h a n  t r a d i t i o n a l  m a n u a l
+a n a l y s i s ,
+s u p p o r t i n g  t a r g e t e d  f i n a n c i a l  p l a n n i n g  f o r  m a r k e t  p a r t i c i p a n t s .
+T o g e t h e r ,  t h e s e  m o d u l e s  f o r m  a  h o l i s t i c  s y s t e m  c a p a b l e  o f  s u p p o r t i n g  b o t h
+p r o a c t i v e
+p r i c e  f o r e c a s t i n g  a n d  r e a c t i v e  r i s k  m i t i g a t i o n ,  s i g n i f i c a n t l y  c o n t r i b u t i n g  t o
+f i n a n c i a l
+r e s i l i e n c e  i n  I n d i a ' s  o i l s e e d  c o m m o d i t y  m a r k e t s .
+--- Page 34 ---
+3 1
+3 .  E x p a n s i o n  t o  O t h e r  A g r i c u l t u r a l  C o m m o d i t i e s :  T h e  f r a m e w o r k  c o u l d  b e
+g e n e r a l i z e d  t o  p r e d i c t  p r i c e s  f o r  o t h e r  k e y  a g r i c u l t u r a l  c o m m o d i t i e s  s u c h  a s
+p u l s e s ,  s p i c e s ,  a n d  c o t t o n  u s i n g  t r a n s f e r  l e a r n i n g  a n d  d o m a i n  a d a p t a t i o n
+t e c h n i q u e s .  T h i s  w o u l d  m a k e  t h e  s y s t e m  a p p l i c a b l e  t o  a  b r o a d e r  r a n g e  o f
+a g r i c u l t u r a l  m a r k e t  p a r t i c i p a n t s .
+4 .  G e o s p a t i a l  a n d  C l i m a t e  D a t a  I n t e g r a t i o n :  C o u p l i n g  t h e  p r i c e  p r e d i c t i o n
+m o d u l e
+w i t h  s a t e l l i t e - d e r i v e d  v e g e t a t i o n  i n d i c e s  a n d  g r a n u l a r  w e a t h e r  f o r e c a s t s  c o u l d
+i m p r o v e  m o d e l  a c c u r a c y  b y  c a p t u r i n g  r e g i o n a l  s u p p l y - s i d e  s h o c k s  b e f o r e
+t h e y
+m a t e r i a l i z e  i n  m a r k e t  p r i c e s .
+5 .  I n c o r p o r a t i o n  o f  S e n t i m e n t  A n a l y s i s :  I n t e g r a t i n g  N L P - b a s e d  s e n t i m e n t
+a n a l y s i s
+o f  n e w s  a r t i c l e s ,  g o v e r n m e n t  p o l i c y  a n n o u n c e m e n t s ,  a n d  s o c i a l  m e d i a  d a t a
+r e l a t e d  t o  o i l s e e d  m a r k e t s  c o u l d  h e l p  t h e  m o d e l  a n t i c i p a t e  p r i c e  m o v e m e n t s
+d r i v e n  b y  i n f o r m a t i o n  r a t h e r  t h a n  f u n d a m e n t a l s ,  i m p r o v i n g  s h o r t - t e r m
+f o r e c a s t i n g
+a c c u r a c y .
+6 .  B y  b u i l d i n g  u p o n  t h i s  f o u n d a t i o n a l  w o r k ,  t h e  s y s t e m  c a n  e v o l v e  i n t o  a
+r e a l - t i m e ,
+m u l t i - l a y e r e d  c o m m o d i t y  p r i c e  i n t e l l i g e n c e  a n d  r i s k  m a n a g e m e n t  p l a t f o r m ,
+s c a l a b l e  a c r o s s  d i f f e r e n t  a g r i c u l t u r a l  c o m m o d i t i e s  a n d  m a r k e t  r e g i o n s .
+--- Page 35 ---
+3 3
+O i l s e e d  P r i c e  P r e d i c t i o n  D a t a  P r e p r o c e s s i n g :
+ 
+L i n e a r  R e g r e s s i o n  T r a i n i n g :
+ 
+ 
+A P P E N D I C E S  A P P E N D I X  1
+C O D I N G
+i m p o r t  p a n d a s  a s  p d  i m p o r t  n u m p y  a s  n p  f r o m  s k l e a r n . p r e p r o c e s s i n g  i m p o r t
+M i n M a x S c a l e r  f r o m  s k l e a r n . m o d e l _ s e l e c t i o n  i m p o r t  t r a i n _ t e s t _ s p l i t  i m p o r t
+j o b l i b ,  o s  d a t a _ f o l d e r  =  r " D : \ O i l s e e d P r i c e P r e d i c t i o n \ d a t a "  p r i c e _ d a t a _ p a t h  =
+o s . p a t h . j o i n ( d a t a _ f o l d e r ,  " o i l s e e d _ p r i c e s _ m c x _ n c d e x . c s v " )  d f  =
+p d . r e a d _ c s v ( p r i c e _ d a t a _ p a t h ,  e n c o d i n g = " l a t i n 1 " ,  l o w _ m e m o r y = F a l s e )  d f [ " D a t e " ]  =
+p d . t o _ d a t e t i m e ( d f [ " D a t e " ] ,  e r r o r s = " c o e r c e " )  d f . d r o p n a ( s u b s e t = [ " D a t e " ] ,
+i n p l a c e = T r u e )  d f . s o r t _ v a l u e s ( b y = " D a t e " ,  i n p l a c e = T r u e )  c o l u m n s  =
+[ " O p e n " , " H i g h " ,
+" L o w " , " C l o s e " , " V o l u m e " , " O p e n I n t e r e s t " , " S e a s o n a l I n d e x " , " C r u d e O i l " ]  d f  =
+d f [ c o l u m n s ]  d f  =  d f . a p p l y ( p d . t o _ n u m e r i c ,  e r r o r s = " c o e r c e " )  d f . f i l l n a ( m e t h o d = ' f f i l l ' ,
+i n p l a c e = T r u e )  #  F e a t u r e  E n g i n e e r i n g :  L a g  f e a t u r e s  d f [ " C l o s e _ l a g 1 " ]  =
+d f [ " C l o s e " ] . s h i f t ( 1 )  d f [ " C l o s e _ l a g 5 " ]  =  d f [ " C l o s e " ] . s h i f t ( 5 )  d f [ " C l o s e _ l a g 1 0 " ]  =
+d f [ " C l o s e " ] . s h i f t ( 1 0 )  d f . d r o p n a ( i n p l a c e = T r u e )  f e a t u r e s _ t o _ s c a l e  =
+[ " O p e n " , " H i g h " , " L o w " , " V o l u m e " , " O p e n I n t e r e s t " ,
+" S e a s o n a l I n d e x " , " C r u d e O i l " , " C l o s e _ l a g 1 " , " C l o s e _ l a g 5 " , " C l o s e _ l a g 1 0 " ]  s c a l e r  =
+M i n M a x S c a l e r ( )  s c a l e r . f i t ( d f [ f e a t u r e s _ t o _ s c a l e ] )  d f _ s c a l e d  =  d f . c o p y ( )
+d f _ s c a l e d [ f e a t u r e s _ t o _ s c a l e ]  =  s c a l e r . t r a n s f o r m ( d f [ f e a t u r e s _ t o _ s c a l e ] )
+s c a l e r _ s a v e _ p a t h  =  o s . p a t h . j o i n ( d a t a _ f o l d e r ,  " s c a l e r . p k l " )  j o b l i b . d u m p ( s c a l e r ,
+s c a l e r _ s a v e _ p a t h )  X  =  d f _ s c a l e d [ f e a t u r e s _ t o _ s c a l e ]  y  =  d f _ s c a l e d [ " C l o s e " ]
+X . t o _ c s v ( o s . p a t h . j o i n ( d a t a _ f o l d e r ,  " X _ p r o c e s s e d . c s v " ) ,  i n d e x = F a l s e )
+y . t o _ c s v ( o s . p a t h . j o i n ( d a t a _ f o l d e r ,  " y _ p r o c e s s e d . c s v " ) ,  i n d e x = F a l s e )
+i m p o r t  n u m p y  a s  n p  i m p o r t  p a n d a s  a s  p d  i m p o r t  j o b l i b  f r o m
+s k l e a r n . l i n e a r _ m o d e l   i m p o r t  R i d g e  f r o m  s k l e a r n . m o d e l _ s e l e c t i o n  i m p o r t
+c r o s s _ v a l _ s c o r e  f r o m  s k l e a r n . m e t r i c s  i m p o r t  m e a n _ a b s o l u t e _ e r r o r ,
+m e a n _ s q u a r e d _ e r r o r ,  r 2 _ s c o r e  d a t a _ d i r  =  ' D : / O i l s e e d P r i c e P r e d i c t i o n / d a t a '  X  =
+p d . r e a d _ c s v ( f ' { d a t a _ d i r } / X _ p r o c e s s e d . c s v ' )  y  =
+p d . r e a d _ c s v ( f ' { d a t a _ d i r } / y _ p r o c e s s e d . c s v ' ) . s q u e e z e ( )  f r o m
+s k l e a r n . m o d e l _ s e l e c t i o n  i m p o r t  t r a i n _ t e s t _ s p l i t  X _ t r a i n ,  X _ t e s t ,  y _ t r a i n ,  y _ t e s t  =
+t r a i n _ t e s t _ s p l i t ( X ,  y ,  t e s t _ s i z e = 0 . 2 ,  s h u f f l e = F a l s e )  #  T r a i n  R i d g e  R e g r e s s i o n
+m o d e l  m o d e l  =  R i d g e ( a l p h a = 0 . 1 )  m o d e l . f i t ( X _ t r a i n ,  y _ t r a i n )  #  C r o s s - v a l i d a t i o n
+c v _ s c o r e s  =  c r o s s _ v a l _ s c o r e ( m o d e l ,  X _ t r a i n ,  y _ t r a i n ,  c v = 5 ,  s c o r i n g = ' r 2 ' )
+p r i n t ( f " C V  R 2  S c o r e s :  { c v _ s c o r e s } " )  p r i n t ( f " M e a n  C V  R 2 :
+{ c v _ s c o r e s . m e a n ( ) : . 4 f } " )  #  E v a l u a t i o n  y _ p r e d  =  m o d e l . p r e d i c t ( X _ t e s t )  m a e  =
+m e a n _ a b s o l u t e _ e r r o r ( y _ t e s t ,  y _ p r e d )  r m s e  =  n p . s q r t ( m e a n _ s q u a r e d _ e r r o r ( y _ t e s t ,
+y _ p r e d ) )  r 2  =  r 2 _ s c o r e ( y _ t e s t ,  y _ p r e d )  p r i n t ( f " M A E :  { m a e : . 4 f } ,  R M S E :
+{ r m s e : . 4 f } ,  R 2 :  { r 2 : . 4 f } " )  #  S a v e  m o d e l  j o b l i b . d u m p ( m o d e l ,
+f ' { d a t a _ d i r } / l i n e a r _ r e g r e s s i o n _ m o d e l . p k l ' )  n p . s a v e ( f ' { d a t a _ d i r } / y _ t e s t . n p y ' ,
+y _ t e s t )  n p . s a v e ( f ' { d a t a _ d i r } / y _ p r e d . n p y ' ,  y _ p r e d )
+--- Page 36 ---
+3
+4
+f r o m  f l a s k  i m p o r t  F l a s k ,  r e n d e r _ t e m p l a t e ,  r e q u e s t ,  j s o n i f y  i m p o r t  n u m p y  a s  n p  i m p o r t
+p a n d a s  a s  p d  i m p o r t  j o b l i b  a p p  =  F l a s k ( _ _ n a m e _ _ )  M O D E L _ D I R  =
+' D : / O i l s e e d P r i c e P r e d i c t i o n / d a t a '  m o d e l  =
+j o b l i b . l o a d ( f ' { M O D E L _ D I R } / l i n e a r _ r e g r e s s i o n _ m o d e l . p k l ' )  s c a l e r  =
+j o b l i b . l o a d ( f ' { M O D E L _ D I R } / s c a l e r . p k l ' )  h e d g e _ m o d e l =
+j o b l i b . l o a d ( f ' { M O D E L _ D I R } / h e d g e _ r a t i o _ m o d e l . p k l ' )  @ a p p . r o u t e ( ' / ' )  d e f  h o m e ( ) :  r e t u r n
+r e n d e r _ t e m p l a t e ( ' i n d e x . h t m l ' )  @ a p p . r o u t e ( ' / p r e d i c t ' ,  m e t h o d s = [ ' P O S T ' ] )  d e f  p r e d i c t ( ) :
+t r y :  o p e n _ p  =  f l o a t ( r e q u e s t . f o r m [ ' o p e n _ p r i c e ' ] )  h i g h  =  f l o a t ( r e q u e s t . f o r m [ ' h i g h _ p r i c e ' ] )
+l o w  =  f l o a t ( r e q u e s t . f o r m [ ' l o w _ p r i c e ' ] )  v o l u m e  =  f l o a t ( r e q u e s t . f o r m [ ' v o l u m e ' ] )  o i  =
+f l o a t ( r e q u e s t . f o r m [ ' o p e n _ i n t e r e s t ' ] )
+s e a s o n  =  f l o a t ( r e q u e s t . f o r m [ ' s e a s o n a l _ i n d e x ' ] )  c r u d e  =  f l o a t ( r e q u e s t . f o r m [ ' c r u d e _ o i l ' ] )
+l a g 1  =  f l o a t ( r e q u e s t . f o r m [ ' l a g 1 ' ] )  l a g 5  =  f l o a t ( r e q u e s t . f o r m [ ' l a g 5 ' ] )  l a g 1 0  =
+f l o a t ( r e q u e s t . f o r m [ ' l a g 1 0 ' ] )  f e a t u r e s  =
+n p . a r r a y ( [ [ o p e n _ p , h i g h , l o w , v o l u m e , o i , s e a s o n , c r u d e , l a g 1 , l a g 5 , l a g 1 0 ] ] )  s c a l e d  =
+s c a l e r . t r a n s f o r m ( f e a t u r e s )  p r e d  =  m o d e l . p r e d i c t ( s c a l e d ) [ 0 ]  #  I n v e r s e  t r a n s f o r m  f o r
+d i s p l a y  p r e d i c t e d _ p r i c e  =  r o u n d ( p r e d  *  1 0 0 0 0 ,  2 )  #  s c a l e  b a c k  a p p r o x  #  H e d g i n g  a d v i c e
+h e d g e _ r a t i o  =  r o u n d ( f l o a t ( h e d g e _ m o d e l . c o e f _ [ 0 ] ) ,  4 )  h e d g e _ l o t s  =  r o u n d ( h e d g e _ r a t i o  *
+1 0 ,  2 )  r e t u r n  j s o n i f y ( {  ' p r e d i c t e d _ p r i c e ' :  p r e d i c t e d _ p r i c e ,  ' h e d g e _ r a t i o ' :  h e d g e _ r a t i o ,
+' r e c o m m e n d e d _ l o t s ' :  h e d g e _ l o t s ,  ' s t a t u s ' :  ' P r e d i c t i o n  s u c c e s s f u l '  } )  e x c e p t  E x c e p t i o n  a s  e :
+r e t u r n  j s o n i f y ( { ' e r r o r ' :  s t r ( e ) } )  i f  _ _ n a m e _ _  = =  ' _ _ m a i n _ _ ' :  a p p . r u n ( d e b u g = T r u e )
+F l a s k  A p p l i c a t i o n :
+i m p o r t  n u m p y a s n p  i m p o r t  p a n d a s  a s  p d  i m p o r t  j o b l i b  f r o m
+s k l e a r n . l i n e a r _ m o d e l  i m p o r t  L i n e a r R e g r e s s i o n  d a t a _ d i r  =
+' D : / O i l s e e d P r i c e P r e d i c t i o n / d a t a '  s p o t _ p r i c e s  =
+p d . r e a d _ c s v ( f ' { d a t a _ d i r } / s p o t _ p r i c e s . c s v ' ) [ ' P r i c e ' ] . v a l u e s  f u t u r e _ p r i c e s  =
+p d . r e a d _ c s v ( f ' { d a t a _ d i r } / f u t u r e s _ p r i c e s . c s v ' ) [ ' P r i c e ' ] . v a l u e s  #  C o m p u t e  p r i c e
+c h a n g e s  d e l t a _ s p o t  =  n p . d i f f ( s p o t _ p r i c e s )  d e l t a _ f u t u r e  =  n p . d i f f ( f u t u r e _ p r i c e s )
+#  O L S  h e d g e  r a t i o  h e d g e _ m o d e l  =  L i n e a r R e g r e s s i o n ( f i t _ i n t e r c e p t = T r u e )
+h e d g e _ m o d e l . f i t ( d e l t a _ f u t u r e . r e s h a p e ( - 1 , 1 ) ,  d e l t a _ s p o t )  h e d g e _ r a t i o  =
+h e d g e _ m o d e l . c o e f _ [ 0 ]  p r i n t ( f " O p t i m a l  H e d g e  R a t i o :  { h e d g e _ r a t i o : . 4 f } " )  #
+V a r i a n c e  r e d u c t i o n  v a r _ u n h e d g e d  =  n p . v a r ( d e l t a _ s p o t )  h e d g e d _ p o s i t i o n  =
+d e l t a _ s p o t  -  h e d g e _ r a t i o  *  d e l t a _ f u t u r e  v a r _ h e d g e d  =  n p . v a r ( h e d g e d _ p o s i t i o n )
+v a r i a n c e _ r e d u c t i o n  =  ( 1  -  v a r _ h e d g e d  /  v a r _ u n h e d g e d )  *  1 0 0  p r i n t ( f " V a r i a n c e
+R e d u c t i o n  f r o m  H e d g i n g :  { v a r i a n c e _ r e d u c t i o n : . 2 f } % " )
+j o b l i b . d u m p ( h e d g e _ m o d e l ,  f ' { d a t a _ d i r } / h e d g e _ r a t i o _ m o d e l . p k l ' )
+H e d g i n g  S t r a t e g y  C o m p u t a t i o n :
+--- Page 37 ---
+3 5
+A P P E N D I X  2
+S C R E E N S H O T S
+F i g  A 2 . 1  S a m p l e  O i l s e e d  P r i c e  D a t a s e t  ( N C D E X / M C X )
+[ S c r e e n s h o t :  H i s t o r i c a l  o i l s e e d  p r i c e  d a t a  t a b l e  s h o w i n g  D a t e ,  O p e n ,  H i g h ,  L o w ,
+C l o s e ,  V o l u m e  c o l u m n s  f o r  g r o u n d n u t  a n d  m u s t a r d  c o m m o d i t i e s  f r o m  M C X / N C D E X
+r e c o r d s ]
+--- Page 38 ---
+F i g  A 2 . 7  R i s k  A s s e s s m e n t  C h a r t s  ( a )  B e f o r e  H e d g i n g  ( b )  A f t e r  H e d g i n g
+F i g  A 2 . 6  C o m p a r i s o n  o f  P r e d i c t e d  a n d  A c t u a l  P r i c e s  o v e r  T i m e  [ S c r e e n s h o t :  M u l t i - l i n e  c h a r t
+s h o w i n g  p r e d i c t e d  v s .  a c t u a l  p r i c e  c o m p a r i s o n  a c r o s s  a l l
+f o u r  o i l s e e d  c o m m o d i t i e s  o v e r  t h e  e v a l u a t i o n  p e r i o d ]
+F i g  A 2 . 5  H e d g i n g  S t r a t e g y  R e c o m m e n d a t i o n  O u t p u t
+F i g  A 2 . 4  P r e d i c t e d  P r i c e  O u t p u t  s h o w n  i n  t h e  D a s h b o a r d
+[ S c r e e n s h o t :  D a s h b o a r d  d i s p l a y i n g  p r e d i c t e d  n e x t - d a y  c l o s i n g  p r i c e  o f  ■ 5 , 8 4 7 . 2 3  p e r
+q u i n t a l  f o r  g r o u n d n u t ,  w i t h  c o n f i d e n c e  i n t e r v a l  a n d  t r e n d  d i r e c t i o n  i n d i c a t o r ]
+F i g  A 2 . 3  U I  o f  t h e  W e b  I n t e r f a c e  f o r  P r e d i c t i n g  O i l s e e d  P r i c e s
+[ S c r e e n s h o t :  F l a s k  w e b  a p p l i c a t i o n  i n t e r f a c e  s h o w i n g  i n p u t  f i e l d s  f o r  C o m m o d i t y
+T y p e ,  O p e n  P r i c e ,  H i g h ,  L o w ,  V o l u m e ,  S e a s o n a l  I n d e x ,  C r u d e  O i l  P r i c e ,  a n d  a
+P r e d i c t  b u t t o n ]
+F i g  A 2 . 2  P r e d i c t e d  v s .  A c t u a l  O i l s e e d  P r i c e s  u s i n g  L i n e a r  R e g r e s s i o n  [ S c r e e n s h o t :  L i n e  c h a r t
+c o m p a r i n g  a c t u a l  c l o s i n g  p r i c e s  v s .  L i n e a r  R e g r e s s i o n
+p r e d i c t e d  p r i c e s  o v e r  t h e  2 0 2 4  t e s t  p e r i o d ,  s h o w i n g  c l o s e  a l i g n m e n t  b e t w e e n  t h e  t w o
+s e r i e s ]
+--- Page 39 ---
+3 6
+--- Page 40 ---
+3 7
+R E F E R E N C E S
+[ 1 ]  K u m a r ,  R . ,  S i n g h ,  A . ,  a n d  M e h t a ,  P . ,  " C o m m o d i t y  P r i c e  F o r e c a s t i n g  U s i n g
+M a c h i n e  L e a r n i n g  M o d e l s , "  I n t e r n a t i o n a l  J o u r n a l  o f  A g r i c u l t u r a l  E c o n o m i c s ,  v o l .  4 5 ,
+n o .  2 ,  p p .  1 1 2 - 1 2 8 ,  2 0 2 2 .
+[ 2 ]  S h a r m a ,  R .  a n d  P a t e l ,  D . ,  " O i l s e e d  P r i c e  P r e d i c t i o n  u s i n g  R e g r e s s i o n
+T e c h n i q u e s , "  J o u r n a l  o f  A g r i c u l t u r a l  D a t a  S c i e n c e ,  v o l .  1 2 ,  n o .  4 ,  p p .  7 8 - 9 5 ,  2 0 2 0 .
+[ 3 ]  G u p t a ,  A .  a n d  V e r m a ,  S . ,  " H e d g i n g  E f f i c i e n c y  i n  I n d i a n  C o m m o d i t y  M a r k e t s , "
+F i n a n c e  a n d  E c o n o m i c s  R e v i e w ,  v o l .  1 8 ,  n o .  3 ,  p p .  2 0 3 - 2 1 7 ,  2 0 2 1 .
+[ 4 ]  M e h t a ,  P . ,  J o s h i ,  N .  a n d  I y e r ,  R . ,  " P r e d i c t i v e  A n a l y t i c s  f o r  F u t u r e s  M a r k e t s :  A
+C a s e  S t u d y  o n  S o y b e a n  P r i c e s , "  I n d i a n  C o n f e r e n c e  o n  A g r i c u l t u r a l  A n a l y t i c s ,  p p .
+4 5 - 6 2 ,  2 0 2 1 .
+[ 5 ]  R a o ,  K .  a n d  K r i s h n a n ,  M . ,  " E n s e m b l e  M e t h o d s  f o r  A g r i c u l t u r a l  P r i c e  P r e d i c t i o n , "
+I E E E  T r a n s a c t i o n s  o n  C o m p u t a t i o n a l  F i n a n c e ,  v o l .  9 ,  n o .  1 ,  p p .  3 4 - 4 8 ,  2 0 2 3 .
+[ 6 ]  P a t e l ,  H .  a n d  S h a h ,  B . ,  " P r i c e  V o l a t i l i t y  M o d e l i n g  i n  I n d i a n  O i l s e e d  M a r k e t s , "
+J o u r n a l  o f  C o m m o d i t y  M a r k e t s ,  v o l .  2 2 ,  p .  1 0 0 1 9 7 ,  2 0 2 0 .
+[ 7 ]  S i n g h ,  T .  a n d  A g a r w a l ,  P . ,  " D e e p  L e a r n i n g  v s .  R e g r e s s i o n  f o r  C o m m o d i t y  P r i c e
+F o r e c a s t i n g , "  I n t e r n a t i o n a l  C o n f e r e n c e  o n  F i n a n c i a l  A I ,  p p .  1 5 6 - 1 7 2 ,  2 0 2 2 .
+[ 8 ]  N a i r ,  V .  a n d  B o s e ,  S . ,  " S a t e l l i t e  R e m o t e  S e n s i n g  D a t a  f o r  A g r i c u l t u r a l  P r i c e
+F o r e c a s t i n g , "  R e m o t e  S e n s i n g  A p p l i c a t i o n s  J o u r n a l ,  v o l .  3 1 ,  p .  1 0 0 7 6 8 ,  2 0 2 3 .
+[ 9 ]  C h a k r a b o r t y ,  D .  a n d  M a n d a l ,  R . ,  " R i s k  M a n a g e m e n t  i n  I n d i a n  C o m m o d i t y
+D e r i v a t i v e s :  A  M a c h i n e  L e a r n i n g  P e r s p e c t i v e , "  J o u r n a l  o f  F i n a n c i a l  R i s k
+M a n a g e m e n t ,  v o l .  1 7 ,  n o .  2 ,  p .  1 0 0 4 1 2 ,  2 0 2 4 .
+[ 1 0 ]  M i s h r a ,  A .  a n d  D a s ,  P . ,  " P r i c e  F o r e c a s t i n g  f o r  M u s t a r d  a n d  G r o u n d n u t  u s i n g
+R e g r e s s i o n  A n a l y s i s , "  I n d i a n  J o u r n a l  o f  A g r i c u l t u r a l  E c o n o m i c s ,  v o l .  7 9 ,  n o .  3 ,  p p .  4 4 5 -
+4 6 0 ,  2 0 2 4 .

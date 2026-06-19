@@ -1,0 +1,74 @@
+# Oilseed Price Prediction & Hedging System - End-to-End Explanation
+
+This document provides a comprehensive explanation of how the Oilseed Price Prediction application works from the frontend user interface down to the backend server, and details the end-to-end flow of the Machine Learning models.
+
+---
+
+## 1. Frontend: User Interface & Interaction
+The frontend is designed with a dark, commodity-trading terminal aesthetic. It is built using HTML, CSS (Vanilla), and vanilla JavaScript.
+
+*   **Structure (`templates/index.html`)**: The layout is split into two panels. The left panel contains the data input form, and the right panel dynamically displays the results, hedging recommendations, and performance charts.
+*   **Styling (`static/style.css`)**: Uses CSS variables for consistent theming, flexbox and CSS grids for responsive layout. It features interactive micro-animations (like button hover effects and a loading spinner) for a premium feel.
+*   **Interaction Flow (JavaScript)**:
+    1.  The user selects a commodity (Groundnut, Mustard, Soybean, Sunflower), which optionally pre-fills base data.
+    2.  The user fills in the 10 input fields (Open, High, Low, Volume, Open Interest, Seasonal Index, Crude Oil, and Lag prices).
+    3.  On form submission, the JavaScript intercepts the default submit action, shows a loading spinner, and sends the data asynchronously to the backend `/predict` endpoint using the `fetch` API.
+    4.  Upon receiving the JSON response from the backend, it dynamically updates the KPI cards (Predicted Close Price, Price Signal).
+    5.  It uses **Chart.js** to draw a live Price Trend Forecast line chart, showing the historical lag prices leading up to the predicted price.
+    6.  It populates the Hedging section with the calculated Hedge Ratio, Recommended Futures Lots, and a dynamic contextual text advice box (whether to buy/sell futures based on the bullish/bearish trend).
+
+---
+
+## 2. Backend: API & Orchestration
+The backend is powered by Python and the lightweight **Flask** web framework (`app.py`).
+
+*   **Startup & Initialization**: When the Flask app starts, it immediately loads the pre-trained Machine Learning models and scalers from the disk (from the `models/` directory) into memory using `joblib`.
+*   **Routing**:
+    *   `GET /`: Renders and serves the `index.html` template.
+    *   `GET /graphs/<filename>`: Serves the static Matplotlib charts generated during the training phase.
+    *   `POST /predict`: The core API endpoint that processes the frontend's prediction request.
+*   **Prediction Pipeline (`/predict`)**:
+    1.  Extracts the 10 form inputs and physical exposure size from the request.
+    2.  Constructs a NumPy array maintaining the exact feature order used during training.
+    3.  Passes the array through the loaded `MinMaxScaler` to normalize the data.
+    4.  Feeds the scaled array into the loaded `LinearRegression` price prediction model to get the expected next-day closing price.
+    5.  Retrieves the pre-calculated Optimal Hedge Ratio from the hedge model.
+    6.  Calculates the recommended futures lots by multiplying the hedge ratio by the physical exposure, and dividing by the standard lot size for the commodity (e.g., 10,000 kg).
+    7.  Computes a basic trading signal (Bullish, Bearish, or Neutral) by comparing the predicted price against the 'lag1' (previous day) price.
+    8.  Returns all these data points as a JSON response to the frontend.
+
+---
+
+## 3. Machine Learning Models: End-to-End Pipeline
+The system relies on two main analytical pipelines: Price Prediction and Hedging Strategy.
+
+### A. Data Preprocessing (`preprocessing.py`)
+Before any model can be trained, raw data must be cleaned and prepared:
+1.  **Loading**: Reads historical oilseed market data from a CSV file.
+2.  **Cleaning**: Converts columns to numeric types, coercing errors to NaN. It uses forward-fill (`ffill`) and backward-fill (`bfill`) to handle any missing values without dropping critical time-series data.
+3.  **Feature Engineering**: Creates "lag features" (`Close_lag1`, `Close_lag5`, `Close_lag10`). These represent the closing prices 1, 5, and 10 days ago, allowing the model to understand recent price momentum.
+4.  **Scaling**: Normalizes all feature columns using Scikit-Learn's `MinMaxScaler` so that large values (like Volume) don't dominate smaller values (like Seasonal Index). The fitted scaler is saved to `models/scaler.pkl` for the Flask app to use later.
+5.  **Splitting**: Divides the data into an 80% training set and a 20% testing set.
+
+### B. Price Prediction Model (`train_model.py`)
+This script trains the model that forecasts the next-day price.
+1.  **Algorithm**: Uses Ordinary Least Squares (OLS) `LinearRegression` from Scikit-Learn.
+2.  **Training**: Fits the model on the preprocessed 80% training data (10 features -> 1 target: `Close`).
+3.  **Evaluation**: Tests the model on the 20% holdout set, calculating Mean Absolute Error (MAE), Root Mean Squared Error (RMSE), and R² Score to evaluate accuracy.
+4.  **Visualization**: Generates three analytical charts using Matplotlib:
+    *   *Actual vs Predicted*: A line plot overlaying real prices vs model predictions.
+    *   *Residual Error*: Scatter and histogram plots showing the distribution of prediction errors.
+    *   *Correlation Heatmap*: A matrix showing how strongly each feature correlates with the others.
+    These charts are saved to the `graphs/` folder to be displayed on the frontend.
+5.  **Saving**: The trained model is serialized and saved as `models/linear_regression_model.pkl`.
+
+### C. Hedging Strategy Model (`hedge_strategy.py`)
+This script determines how a trader should protect (hedge) their physical commodity holdings against price drops using Futures contracts.
+1.  **Concept**: The Optimal Hedge Ratio (h*) represents how many futures contracts should be sold per unit of physical commodity owned. It is mathematically equivalent to the slope (β) in a linear regression of Spot price changes vs Futures price changes.
+2.  **Calculation**:
+    *   Loads historical spot and futures prices.
+    *   Calculates daily price changes (returns): `ΔSpot` and `ΔFutures`.
+    *   Fits a `LinearRegression` model: `ΔSpot = β * ΔFutures + intercept`.
+    *   The resulting coefficient `β` is the Optimal Hedge Ratio.
+3.  **Risk Analysis**: Computes the Variance Reduction percentage—this tells the user how much price risk is eliminated by applying this hedge compared to remaining unhedged.
+4.  **Saving**: The hedge model is saved to `models/hedge_ratio_model.pkl` so the Flask backend can easily look up the ratio when serving user requests.

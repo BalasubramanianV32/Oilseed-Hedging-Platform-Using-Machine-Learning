@@ -1,0 +1,384 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>OilSeed AI — Price Prediction &amp; Hedging</title>
+  <link rel="stylesheet" href="/static/style.css" />
+</head>
+<body>
+
+  <!-- ── HEADER ─────────────────────────────────────────────────────────── -->
+  <header class="site-header">
+    <div class="header-inner">
+      <div class="brand">
+        <span class="brand-icon">⬡</span>
+        <div class="brand-text">
+          <span class="brand-title">OilSeed<em>AI</em></span>
+          <span class="brand-sub">MCX · NCDEX Commodity Intelligence</span>
+        </div>
+      </div>
+      <nav class="header-chips">
+        <span class="chip chip--live">● Live Model</span>
+        <span class="chip chip--algo">Linear Regression</span>
+        <span class="chip chip--hedge">Hedging Engine</span>
+      </nav>
+  </header>
+
+  <!-- ── MAIN LAYOUT ────────────────────────────────────────────────────── -->
+  <main class="layout">
+
+    <!-- ── LEFT PANEL: FORM ────────────────────────────────────────────── -->
+    <section class="panel panel--form">
+      <div class="panel-header">
+        <h2 class="panel-title">Price Prediction Inputs</h2>
+        <p class="panel-desc">Enter today's market data to forecast next-day closing price and receive a hedging recommendation.</p>
+      </div>
+
+      <form id="predict-form" class="predict-form" autocomplete="off">
+
+        <!-- Commodity selector -->
+        <div class="form-row form-row--full">
+          <label class="field-label">Commodity</label>
+          <div class="commodity-selector" id="commodity-selector">
+            <button type="button" class="comm-btn active" data-value="Groundnut">Groundnut</button>
+            <button type="button" class="comm-btn" data-value="Mustard">Mustard</button>
+            <button type="button" class="comm-btn" data-value="Soybean">Soybean</button>
+            <button type="button" class="comm-btn" data-value="Sunflower">Sunflower</button>
+          </div>
+          <input type="hidden" name="commodity" id="commodity-input" value="Groundnut" />
+        </div>
+
+        <!-- Price inputs row -->
+        <div class="form-row form-row--3">
+          <div class="field">
+            <label class="field-label" for="open_price">Open Price <span class="unit">₹/qtl</span></label>
+            <input class="field-input" type="number" step="0.01" id="open_price" name="open_price" placeholder="5800.00" required />
+          </div>
+          <div class="field">
+            <label class="field-label" for="high_price">High Price <span class="unit">₹/qtl</span></label>
+            <input class="field-input" type="number" step="0.01" id="high_price" name="high_price" placeholder="5950.00" required />
+          </div>
+          <div class="field">
+            <label class="field-label" for="low_price">Low Price <span class="unit">₹/qtl</span></label>
+            <input class="field-input" type="number" step="0.01" id="low_price" name="low_price" placeholder="5750.00" required />
+          </div>
+        </div>
+
+        <!-- Volume & OI -->
+        <div class="form-row form-row--2">
+          <div class="field">
+            <label class="field-label" for="volume">Volume <span class="unit">lots</span></label>
+            <input class="field-input" type="number" step="1" id="volume" name="volume" placeholder="25000" required />
+          </div>
+          <div class="field">
+            <label class="field-label" for="open_interest">Open Interest <span class="unit">lots</span></label>
+            <input class="field-input" type="number" step="1" id="open_interest" name="open_interest" placeholder="50000" required />
+          </div>
+        </div>
+
+        <!-- Seasonal & Crude -->
+        <div class="form-row form-row--2">
+          <div class="field">
+            <label class="field-label" for="seasonal_index">Seasonal Index</label>
+            <input class="field-input" type="number" step="0.0001" id="seasonal_index" name="seasonal_index" placeholder="1.0500" required />
+          </div>
+          <div class="field">
+            <label class="field-label" for="crude_oil">Crude Oil <span class="unit">$/bbl</span></label>
+            <input class="field-input" type="number" step="0.01" id="crude_oil" name="crude_oil" placeholder="82.50" required />
+          </div>
+        </div>
+
+        <!-- Divider -->
+        <div class="section-divider"><span>Lag Features</span></div>
+
+        <!-- Lag prices -->
+        <div class="form-row form-row--3">
+          <div class="field">
+            <label class="field-label" for="lag1_price">Lag-1 Price <span class="unit">₹/qtl</span></label>
+            <input class="field-input" type="number" step="0.01" id="lag1_price" name="lag1_price" placeholder="5820.00" required />
+          </div>
+          <div class="field">
+            <label class="field-label" for="lag5_price">Lag-5 Price <span class="unit">₹/qtl</span></label>
+            <input class="field-input" type="number" step="0.01" id="lag5_price" name="lag5_price" placeholder="5790.00" required />
+          </div>
+          <div class="field">
+            <label class="field-label" for="lag10_price">Lag-10 Price <span class="unit">₹/qtl</span></label>
+            <input class="field-input" type="number" step="0.01" id="lag10_price" name="lag10_price" placeholder="5760.00" required />
+          </div>
+        </div>
+
+        <!-- Exposure -->
+        <div class="form-row form-row--full">
+          <div class="field">
+            <label class="field-label" for="exposure_kg">Physical Exposure <span class="unit">kg</span></label>
+            <input class="field-input" type="number" step="100" id="exposure_kg" name="exposure_kg" placeholder="10000" required />
+            <span class="field-hint">Amount of physical commodity you hold or plan to buy (e.g. 10000 kg = 1 MT)</span>
+          </div>
+        </div>
+
+        <!-- Submit -->
+        <button type="submit" class="predict-btn" id="predict-btn">
+          <span class="btn-text">Run Prediction</span>
+          <span class="btn-icon">→</span>
+          <span class="btn-loader" aria-hidden="true"></span>
+        </button>
+
+      </form>
+    </section>
+
+    <!-- ── RIGHT PANEL: RESULTS ────────────────────────────────────────── -->
+    <section class="panel panel--results" id="results-panel">
+
+      <!-- Default / placeholder state -->
+      <div class="results-placeholder" id="results-placeholder">
+        <div class="placeholder-icon">⬡</div>
+        <p class="placeholder-text">Fill in the form and click<br /><strong>Run Prediction</strong> to see results.</p>
+      </div>
+
+      <!-- Actual results (hidden until prediction) -->
+      <div class="results-content" id="results-content" style="display:none">
+
+        <div class="result-kpi-grid">
+          <!-- Predicted Price -->
+          <div class="kpi-card kpi-card--primary">
+            <div class="kpi-label">Predicted Close Price</div>
+            <div class="kpi-value" id="res-price">—</div>
+            <div class="kpi-sub">₹ per Quintal · Next Session</div>
+          </div>
+          <!-- Signal -->
+          <div class="kpi-card kpi-card--signal">
+            <div class="kpi-label">Price Signal</div>
+            <div class="kpi-value kpi-value--signal" id="res-signal">—</div>
+            <div class="kpi-sub" id="res-commodity-sub">—</div>
+          </div>
+        </div>
+
+        <!-- Performance Chart -->
+        <div class="chart-container" style="margin-top: 1.5rem; background: #fff; padding: 1rem; border-radius: 8px; border: 1px solid #e2e8f0; box-shadow: 0 1px 3px rgba(0,0,0,0.05);">
+          <h3 style="margin-top: 0; margin-bottom: 1rem; font-size: 1rem; color: #1e293b;">Price Trend Forecast</h3>
+          <canvas id="performanceChart" width="400" height="150"></canvas>
+        </div>
+
+        <!-- Hedge section -->
+        <div class="hedge-section">
+          <h3 class="hedge-title">⚖ Hedging Recommendation</h3>
+          <div class="hedge-grid">
+            <div class="hedge-stat">
+              <div class="hedge-stat__label">Hedge Ratio (β)</div>
+              <div class="hedge-stat__value" id="res-hedge-ratio">—</div>
+            </div>
+            <div class="hedge-stat">
+              <div class="hedge-stat__label">Recommended Futures Lots</div>
+              <div class="hedge-stat__value hedge-stat__value--accent" id="res-lots">—</div>
+            </div>
+            <div class="hedge-stat">
+              <div class="hedge-stat__label">Lot Size</div>
+              <div class="hedge-stat__value" id="res-lot-size">—</div>
+            </div>
+            <div class="hedge-stat">
+              <div class="hedge-stat__label">Exposure Covered</div>
+              <div class="hedge-stat__value" id="res-exposure">—</div>
+            </div>
+          </div>
+
+          <div class="hedge-advice" id="hedge-advice">
+            <!-- Filled dynamically -->
+          </div>
+        </div>
+
+        <!-- Charts section -->
+        <div class="charts-section">
+          <h3 class="charts-title">📊 Model Performance Charts</h3>
+          <div class="charts-grid">
+            <figure class="chart-thumb">
+              <img src="/graphs/actual_vs_predicted.png" alt="Actual vs Predicted" loading="lazy"
+                   onerror="this.parentElement.style.display='none'" />
+              <figcaption>Actual vs Predicted Price</figcaption>
+            </figure>
+            <figure class="chart-thumb">
+              <img src="/graphs/residual_error.png" alt="Residual Errors" loading="lazy"
+                   onerror="this.parentElement.style.display='none'" />
+              <figcaption>Residual Error Analysis</figcaption>
+            </figure>
+            <figure class="chart-thumb chart-thumb--wide">
+              <img src="/graphs/correlation_heatmap.png" alt="Correlation Heatmap" loading="lazy"
+                   onerror="this.parentElement.style.display='none'" />
+              <figcaption>Feature Correlation Heatmap</figcaption>
+            </figure>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- Error state -->
+      <div class="results-error" id="results-error" style="display:none">
+        <div class="error-icon">⚠</div>
+        <p id="error-message">An error occurred.</p>
+      </div>
+
+    </section>
+  </main>
+
+  <!-- ── FOOTER ─────────────────────────────────────────────────────────── -->
+  <footer class="site-footer">
+    <span>OilSeed<em>AI</em> · Linear Regression · MCX / NCDEX Simulation · Built with Python &amp; Flask</span>
+    <span class="footer-disclaimer">⚠ For educational purposes only. Not financial advice.</span>
+  </footer>
+
+  <!-- ── JAVASCRIPT (vanilla, no frameworks) ────────────────────────────── -->
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+  <script>
+    // ── Commodity selector ──────────────────────────────────────────────────
+    document.querySelectorAll(".comm-btn").forEach(btn => {
+      btn.addEventListener("click", () => {
+        document.querySelectorAll(".comm-btn").forEach(b => b.classList.remove("active"));
+        btn.classList.add("active");
+        document.getElementById("commodity-input").value = btn.dataset.value;
+        // Prefill typical base prices per commodity
+        const defaults = {
+          Groundnut: { open: 5800, high: 5950, low: 5750, lag1: 5820, lag5: 5790, lag10: 5760 },
+          Mustard:   { open: 6100, high: 6250, low: 6050, lag1: 6120, lag5: 6080, lag10: 6040 },
+          Soybean:   { open: 4780, high: 4900, low: 4700, lag1: 4800, lag5: 4770, lag10: 4740 },
+          Sunflower: { open: 7300, high: 7450, low: 7200, lag1: 7320, lag5: 7280, lag10: 7250 },
+        };
+        const d = defaults[btn.dataset.value];
+        if (d) {
+          setValue("open_price",  d.open);
+          setValue("high_price",  d.high);
+          setValue("low_price",   d.low);
+          setValue("lag1_price",  d.lag1);
+          setValue("lag5_price",  d.lag5);
+          setValue("lag10_price", d.lag10);
+        }
+      });
+    });
+
+    function setValue(id, val) {
+      const el = document.getElementById(id);
+      if (el && !el.value) el.value = val;
+    }
+
+    // ── Form submission (fetch JSON) ────────────────────────────────────────
+    const form    = document.getElementById("predict-form");
+    const btn     = document.getElementById("predict-btn");
+
+    form.addEventListener("submit", async (e) => {
+      e.preventDefault();
+      showLoading(true);
+      hideResults();
+
+      const formData = new FormData(form);
+
+      try {
+        const res  = await fetch("/predict", { method: "POST", body: formData });
+        const data = await res.json();
+
+        if (data.error) {
+          showError(data.error);
+        } else {
+          showResults(data);
+        }
+      } catch (err) {
+        showError("Network error — make sure Flask is running.");
+      } finally {
+        showLoading(false);
+      }
+    });
+
+    let performanceChartInstance = null;
+
+    // ── Show results ────────────────────────────────────────────────────────
+    function showResults(d) {
+      document.getElementById("results-placeholder").style.display = "none";
+      document.getElementById("results-error").style.display       = "none";
+
+      document.getElementById("res-price").textContent =
+        "₹ " + d.predicted_price.toLocaleString("en-IN", { minimumFractionDigits: 2 });
+
+      document.getElementById("res-signal").textContent    = d.signal;
+      document.getElementById("res-commodity-sub").textContent =
+        d.commodity + " · MCX/NCDEX";
+
+      document.getElementById("res-hedge-ratio").textContent = d.hedge_ratio;
+      document.getElementById("res-lots").textContent        = d.recommended_lots + " Lot(s)";
+      document.getElementById("res-lot-size").textContent    =
+        d.lot_size_kg.toLocaleString("en-IN") + " kg";
+      document.getElementById("res-exposure").textContent    =
+        d.exposure_kg.toLocaleString("en-IN") + " kg";
+
+      // Dynamic advice box
+      const isBull = d.signal.includes("Bullish");
+      const adviceEl = document.getElementById("hedge-advice");
+      adviceEl.innerHTML = isBull
+        ? `<strong>Strategy:</strong> Prices expected to rise. Consider <em>buying futures</em> to lock in lower prices, or reduce your short hedge position.`
+        : `<strong>Strategy:</strong> Prices expected to fall. Sell <strong>${d.recommended_lots} lot(s)</strong> of ${d.commodity} futures on MCX/NCDEX to hedge your ₹${(d.exposure_kg / 100).toLocaleString("en-IN")} quintal physical exposure.`;
+
+      // Ensure the container is visible BEFORE rendering Chart.js so it can calculate dimensions
+      document.getElementById("results-content").style.display = "block";
+
+      // Render Performance Chart
+      const lag10 = parseFloat(document.getElementById("lag10_price").value) || 0;
+      const lag5 = parseFloat(document.getElementById("lag5_price").value) || 0;
+      const lag1 = parseFloat(document.getElementById("lag1_price").value) || 0;
+      const predicted = d.predicted_price;
+
+      const ctx = document.getElementById('performanceChart').getContext('2d');
+      if (performanceChartInstance) {
+          performanceChartInstance.destroy();
+      }
+      
+      performanceChartInstance = new Chart(ctx, {
+          type: 'line',
+          data: {
+              labels: ['Lag 10', 'Lag 5', 'Lag 1', 'Predicted'],
+              datasets: [{
+                  label: 'Price (₹)',
+                  data: [lag10, lag5, lag1, predicted],
+                  borderColor: '#2563eb',
+                  backgroundColor: 'rgba(37, 99, 235, 0.1)',
+                  borderWidth: 2,
+                  pointBackgroundColor: ['#64748b', '#64748b', '#64748b', '#10b981'],
+                  pointRadius: 5,
+                  fill: true,
+                  tension: 0.1
+              }]
+          },
+          options: {
+              responsive: true,
+              plugins: {
+                  legend: { display: false }
+              },
+              scales: {
+                  y: {
+                      beginAtZero: false
+                  }
+              }
+          }
+      });
+
+      // Smooth scroll to results on mobile
+      document.getElementById("results-panel").scrollIntoView({ behavior: "smooth", block: "nearest" });
+    }
+
+    function hideResults() {
+      document.getElementById("results-content").style.display = "none";
+      document.getElementById("results-error").style.display   = "none";
+      document.getElementById("results-placeholder").style.display = "flex";
+    }
+
+    function showError(msg) {
+      document.getElementById("results-placeholder").style.display = "none";
+      document.getElementById("results-content").style.display     = "none";
+      document.getElementById("error-message").textContent = msg;
+      document.getElementById("results-error").style.display = "flex";
+    }
+
+    function showLoading(on) {
+      btn.classList.toggle("loading", on);
+      btn.disabled = on;
+    }
+  </script>
+
+</body>
+</html>
